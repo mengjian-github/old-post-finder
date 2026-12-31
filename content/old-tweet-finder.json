@@ -1,0 +1,429 @@
+{
+  "title": "Old Tweet Finder – Find Old Tweets on X by Date | Old Post Finder",
+  "description": "Find old tweets from any @account by year or date range. Get ready-to-open X search links, copy them, or export a batch to CSV with Pro. Free, no login.",
+  "h1": "Old Tweet Finder",
+  "heroText": "Old Post Finder takes an account and a year, or a date range, and turns it into ready-to-open search links that ask X for one account's posts inside those dates. Nothing is uploaded and nothing is guessed: the query is built in your browser and opens in a tab on X, where your own X session shows the results. The same scan works for your own posts or for someone else's public feed, and the link it gives you is the exact address X's search expects.",
+  "ctas": [
+    {
+      "label": "Build a query for this account",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "find-old-tweets",
+      "title": "Find an account's old tweets",
+      "body": "Type a handle, pick a year, and the old tweet finder writes the since: and until: clauses for you. Each result card holds one ready-to-open link to X for that account and that year, and the link travels with the account and the year inside it.",
+      "items": [
+        {
+          "title": "The handle is always an account",
+          "body": "A scan is anchored on from:, so the window applies to one author's posts and never to replies other people sent them. That is the difference between this page and an all-of-X phrase search."
+        },
+        {
+          "title": "The window is written twice",
+          "body": "since: sets the first day and until: the day after the last one, because X reads the until: date as a stop point rather than an included day. A month range therefore covers the whole last day."
+        },
+        {
+          "title": "The link survives copying",
+          "body": "The address encodes every operator, so a link pasted into a message or a spreadsheet still opens the same search on any device. Quotes and spaces inside a phrase are encoded rather than dropped."
+        },
+        {
+          "title": "Years are built one at a time",
+          "body": "Four years means four links, each with its own January boundary. Opening them in order walks a timeline backward without scrolling a single profile page or tripping its lazy loading."
+        },
+        {
+          "title": "Replies and quotes stay out",
+          "body": "from: alone excludes most replies and reposts sent to others. Add filter:replies when you do want reply posts in the result, or keep the exclusion to read only what the account published."
+        },
+        {
+          "title": "No session, no result",
+          "body": "The link is valid straight away, but X runs the search only for a signed-in session, which is a step the builder cannot and does not skip. A private browser window asks for that login too."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Enter the handle",
+          "body": "Type @name or name. The builder rewrites it as from:name and stops on an account it cannot read, instead of opening a search that returns nothing. An extra @ is dropped, so a copy-pasted profile string still works."
+        },
+        {
+          "title": "Choose a year or a date range",
+          "body": "A year gives since:2021-01-01 until:2022-01-01. A range gives since:2021-03-04 until:2021-04-01; an end date is included by asking X to stop the following day. The quick year buttons cover the last several years in one click."
+        },
+        {
+          "title": "Add the words you remember",
+          "body": "A phrase in quotes matches the exact words. A minus word removes replies you do not want, and optional engagement floors keep only posts with that many likes or reposts. An empty box adds nothing to the query."
+        },
+        {
+          "title": "Copy the link or open it on X",
+          "body": "One click copies the full x.com/search?q= address; another opens it in a new tab. On a paid plan the saved searches you keep hold that date range, so a year you scan twice needs no retyping."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples you can check",
+      "body": "Three accounts, three questions. Each example shows the query the old tweet finder produces and the link it becomes, so you can see what lands on X before you click. The operator text in the middle column is exactly what X receives once the address is encoded.",
+      "items": [
+        {
+          "title": "The quote you remember",
+          "body": "With from:acme \"price drop\" -filter:replies, X returns only the exact phrase, replies left out. The minus sign sits in front of the filter, so the term is subtracted rather than searched for."
+        },
+        {
+          "title": "All posts from one year",
+          "body": "With from:acme since:2019-01-01 until:2020-01-01, the year itself is the date range. The until date is the first of the next year, so the last of December is inside it."
+        },
+        {
+          "title": "The posts people liked",
+          "body": "With from:acme since:2024-01-01 until:2025-01-01 min_faves:50, only posts with at least 50 likes return. The count is a floor, so a post with 51 likes matches too."
+        },
+        {
+          "title": "A leap day inside the range",
+          "body": "from:acme since:2024-02-01 until:2024-03-01 covers the 29th of February, because February 2024 has one. A non-leap year has no such day, and the range simply spans the shorter month."
+        },
+        {
+          "title": "An April range",
+          "body": "from:acme since:2024-04-01 until:2024-05-01 asks for April as a whole, since the 30th is the last day before the stop date. Nothing is dropped at the month's end."
+        },
+        {
+          "title": "What the encoding does",
+          "body": "The tilde-encoded address turns a colon into %3A and a space into %20, so X parses the operator as an operator. A plain-text copy keeps the readable form for a spreadsheet."
+        }
+      ],
+      "table": {
+        "caption": "Queries the old tweet finder builds for three common questions",
+        "columns": [
+          "Question",
+          "Query written",
+          "What opens on X"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Every post from a launch account in 2019",
+              "from:acme since:2019-01-01 until:2020-01-01",
+              "https://x.com/search?q=from%3Aacme%20since%3A2019-01-01%20until%3A2020-01-01"
+            ],
+            "status": "working",
+            "recordKey": "old-tweet-finder-example-1",
+            "evidenceRefs": [
+              "ev_141",
+              "ev_098"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://xtracticle.com/"
+          },
+          {
+            "cells": [
+              "Only image posts from one account, March 2024",
+              "from:acme since:2024-03-01 until:2024-04-01 filter:images",
+              "https://x.com/search?q=from%3Aacme%20since%3A2024-03-01%20until%3A2024-04-01%20filter%3Aimages"
+            ],
+            "status": "working",
+            "recordKey": "old-tweet-finder-example-2",
+            "evidenceRefs": [
+              "ev_141",
+              "ev_098"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://xtracticle.com/"
+          },
+          {
+            "cells": [
+              "A remembered phrase, minus replies, with a 50-like floor",
+              "from:acme \"price drop\" -filter:replies min_faves:50",
+              "https://x.com/search?q=from%3Aacme%20%22price%20drop%22%20-filter%3Areplies%20min_faves%3A50"
+            ],
+            "status": "working",
+            "recordKey": "old-tweet-finder-example-3",
+            "evidenceRefs": [
+              "ev_141",
+              "ev_098"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://xtracticle.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "what-it-cannot-find",
+      "title": "What an account scan cannot find",
+      "body": "What an old tweet finder scan returns compares to what X's own search can show, which has real edges. Know them before you trust an empty result.",
+      "items": [
+        {
+          "title": "Posts that were taken down",
+          "body": "A post that is gone returns nothing. The builder cannot recover removed content, and [X's advanced search guide](https://help.x.com/en/using-x/x-advanced-search) describes the same boundary, so a blank result means the posts are not in X's index."
+        },
+        {
+          "title": "Searches before you sign in",
+          "body": "X serves advanced search to a signed-in session. A link opened in a tab with no X session asks you to log in first, so the result you expect may wait behind one screen."
+        },
+        {
+          "title": "Accounts older than the record",
+          "body": "A year before the account existed returns nothing. The builder reads the year you type, so check the account's own start date on X first. A renamed handle also stops matching its older posts."
+        },
+        {
+          "title": "Private and protected accounts",
+          "body": "A protected account's posts never appear in public search. A handle that resolves but returns no results can mean the account has locked its posts, or that the handle now belongs to someone else."
+        },
+        {
+          "title": "A gap inside the window",
+          "body": "X's search returns what its index holds. A run of months with no results can be a quiet stretch rather than a limit, so widen the range before you conclude a post never existed."
+        },
+        {
+          "title": "Whole-site answers to the same question",
+          "body": "A single year's scan is not the same as asking Google or an archive for a phrase: those tools read a different index. If a phrase from a post is the goal, the [date search builder](/twitter-search-by-date/) can scope to one day."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions visitors ask",
+      "body": "The six answers below cover what a scan returns, what it refuses and what a paid plan adds. They are written to be quoted whole, so each begins with its answer. If a question about a specific date or account is not here, the [contact page](/contact/) takes it."
+    },
+    {
+      "id": "date-windows",
+      "title": "Dates the builder writes",
+      "body": "A date range the old tweet finder writes is two dates typed or picked, and one rule decides everything the link says: the last day is included. X's until: operator stops before its date, so the builder always writes the day after.",
+      "items": [
+        {
+          "title": "One day",
+          "body": "Since and until the same day becomes a two-day span in the link: since:2024-06-14 until:2024-06-15. That is how a single day's posts are asked for without losing the last 24 hours."
+        },
+        {
+          "title": "A month",
+          "body": "A March range is since:2024-03-01 until:2024-04-01. The first of the next month is the stop date, so the 31st stays in the result."
+        },
+        {
+          "title": "A year",
+          "body": "A year is since:2024-01-01 until:2025-01-01, which is also what the quick year buttons write. Nothing else is added, so the year reads as one clean filter."
+        },
+        {
+          "title": "Leap day",
+          "body": "A 29 February exists only in a leap year, and the range that contains it keeps it. February 2024 has 29 days; a range ending there stops on 1 March."
+        },
+        {
+          "title": "Upside-down dates",
+          "body": "An end earlier than the start is refused before any link is made, so a link is never produced for a range that could return nothing. Change one date and the preview updates."
+        },
+        {
+          "title": "Crossing New Year",
+          "body": "A range from December into January stays a single window: since one year's date, until the next year's. It does not need splitting into two scans."
+        }
+      ]
+    },
+    {
+      "id": "batch-by-account-and-year",
+      "title": "Scanning many accounts at once",
+      "body": "A single link answers one account and one year. When the question is a list of accounts across several years, the batch builder writes the whole set and hands it back as a table you can paste or save.",
+      "items": [
+        {
+          "title": "One row per account and year",
+          "body": "Each row is a single query and a single address, so a long scan never becomes one giant search X would truncate."
+        },
+        {
+          "title": "Reasons, not blanks",
+          "body": "A skipped row keeps its place in the list with the reason attached. You see the failure before the file is saved, not after."
+        },
+        {
+          "title": "The same link either way",
+          "body": "A batch row builds the identical address the single-query builder would, including the next-day until: rule, so the two paths agree."
+        },
+        {
+          "title": "Copy works anywhere",
+          "body": "The copied set is plain text: one row per line, fields separated by commas. A spreadsheet import or a message to a colleague both read it."
+        }
+      ],
+      "steps": [
+        {
+          "title": "List the accounts",
+          "body": "Paste handles one per line or separated by commas. Each becomes a from: clause on its own row, and a handle that cannot be read is skipped with its reason beside it."
+        },
+        {
+          "title": "Choose the years",
+          "body": "Set a first and last year and every year in between becomes a row. A three-account, four-year list is twelve rows, each with its own since: and until: pair, which is the old tweet finder's shape for a multi-year sweep."
+        },
+        {
+          "title": "Read the skipped rows",
+          "body": "Rows that fail carry a reason: an unreadable handle, a date that runs backwards, a year before the account could have posted. The reasons sit beside the row so nothing disappears silently."
+        },
+        {
+          "title": "Take the table",
+          "body": "Copy the whole set, or export the valid rows to a CSV file with the account, year, query and search link as columns. The file opens in any spreadsheet, and the link column can be pasted straight into a browser."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "When a link returns nothing",
+      "body": "An empty result from an old tweet finder scan has a short list of causes, and you can check each one in the query text itself before opening anything on X. Work down the list in order.",
+      "items": [
+        {
+          "title": "The handle lost its characters",
+          "body": "An underscore or a digit inside a handle is part of the name; drop one and from: points at nobody. Read the query text and confirm the handle matches the profile exactly."
+        },
+        {
+          "title": "The year is wrong",
+          "body": "A post from 2019 does not answer since:2020-01-01. Shift the range a year earlier and re-open; the boundary is the first day of the year, not the day the post was written."
+        },
+        {
+          "title": "The phrase is too narrow",
+          "body": "Quotes force an exact match, so a guessed quotation returns nothing. Remove the quotes, search the one distinctive word instead, then re-add the phrase once the post surfaces."
+        },
+        {
+          "title": "An engagement floor is too high",
+          "body": "min_faves:50 rules out everything below that count. Lower it to 10 and the post that sits at 49 appears. The floor is a filter, not a ranking."
+        },
+        {
+          "title": "The session is signed out",
+          "body": "X will not run an advanced search without a signed-in session. A link that bounces to the sign-in screen is not a broken link, and the same address runs once you are in."
+        },
+        {
+          "title": "The account is protected or renamed",
+          "body": "Search cannot read a locked account, and a rename leaves a new handle that matches none of the older posts. Check the profile first, then rebuild the link for the handle that exists today."
+        },
+        {
+          "title": "The results stopped at a boundary",
+          "body": "X returns the newest matches first and the list can thin out on a busy year. Open the same query with a narrower month inside the year to see the rest."
+        }
+      ]
+    },
+    {
+      "id": "what-the-link-does",
+      "title": "What the link does and does not do",
+      "body": "The address is the product: the old tweet finder carries the whole query and nothing else. Past that, the tool reads no tweet, keeps no record and asks for no permission from X.",
+      "items": [
+        {
+          "title": "It carries the whole query",
+          "body": "Account, dates, phrase, exclusions and floors all travel inside one address, so a link is a complete record of the search and needs no database beside it."
+        },
+        {
+          "title": "It stores nothing about you",
+          "body": "No account is created to build a link and no search history is kept on this site. The query exists in the text you can read and copy; clearing the tab leaves nothing behind."
+        },
+        {
+          "title": "It does not read or rank posts",
+          "body": "No tweet text is fetched, counted or displayed here. Anything that looks like a result list lives on X, and a change there never changes what this page shows."
+        },
+        {
+          "title": "It does not replace the account's export",
+          "body": "A scan shows a year's posts on screen; an archive sits with the account that owns it. This tool is the way to find what is still up, not a copy of it."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I find an account's old tweets on X?",
+      "answer": "Enter the handle in the old tweet finder, choose a year or a date range, and open the link it builds. The link asks X for from:handle plus since: and until: dates, so X returns that account's posts inside the window in one search. For several years, build one row per year and open them."
+    },
+    {
+      "question": "Does an old tweet finder work without signing in?",
+      "answer": "The builder itself needs no login and nothing is created on your device. The link it produces opens on X, and X asks you to sign in before it runs an advanced search, so a session is what the results need. The built link is the same one you would type by hand."
+    },
+    {
+      "question": "Can it show a post that was deleted?",
+      "answer": "No. The link asks X to search what X still indexes, so a removed post returns nothing and the builder never claims otherwise. An archive may hold a copy of a removed post, but this page does not search one, and an empty year is not proof that nothing existed."
+    },
+    {
+      "question": "Why does a date range come back empty?",
+      "answer": "Check the handle first: a typo or a protected account returns no rows. Then check the year against the account's start date. An end date is inclusive, and the builder writes the following day as until:, so a one-day range still returns that day's posts."
+    },
+    {
+      "question": "Can I build links for several accounts at once?",
+      "answer": "Yes, on a paid plan. The batch builder writes one row per account and year, copies them as a set, and exports the valid rows to a CSV file. Rows it skips carry the reason, so you see which handle failed before the file is saved. The [pricing page](/pricing/) shows what each batch limit allows."
+    },
+    {
+      "question": "Is the query the same as X's own advanced search?",
+      "answer": "It saves the screen and the typing rather than replacing it. The builder writes the same operators X's advanced search fills in, including the since: and until: dates, and encodes them into the search address exactly as X expects. Review the query text before you open it if it matters."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://oldpostfinder.com/old-tweet-finder/#webapp",
+        "name": "Old Post Finder",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any modern browser",
+        "url": "https://oldpostfinder.com/old-tweet-finder/",
+        "description": "Old Post Finder builds X advanced search links from an account and a year or date range, ready to open on X."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://oldpostfinder.com/old-tweet-finder/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Old Post Finder",
+            "item": "https://oldpostfinder.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Old Tweet Finder",
+            "item": "https://oldpostfinder.com/old-tweet-finder/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://oldpostfinder.com/old-tweet-finder/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I find an account's old tweets on X?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Enter the handle in the old tweet finder, choose a year or a date range, and open the link it builds. The link asks X for from:handle plus since: and until: dates, so X returns that account's posts inside the window in one search."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does an old tweet finder work without signing in?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The builder itself needs no login and nothing is created on your device. The link it produces opens on X, and X asks you to sign in before it runs an advanced search."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can it show a post that was deleted?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The link asks X to search what X still indexes, so a removed post returns nothing. An archive may hold a copy, but this page does not search one."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a date range come back empty?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check the handle first, then the year against the account's start date. An end date is inclusive, and the builder writes the following day as until:."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I build links for several accounts at once?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, on a paid plan. The batch builder writes one row per account and year, and exports the valid rows to a CSV file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the query the same as X's own advanced search?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The builder writes the same operators X's advanced search fills in, including the since: and until: dates, and encodes them into the search address exactly as X expects."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

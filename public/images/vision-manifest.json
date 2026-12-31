@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-31T06:53:10.251Z",
+  "assets": {
+    "/images/phone-search-session.png": {
+      "path": "/images/phone-search-session.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Top-down view of a white desk where two hands hold a smartphone with a blank white screen; a laptop, pink pen, printed photos, notebook, and cup sit around the edges.",
+      "subjectTags": [
+        "smartphone",
+        "hands",
+        "desk",
+        "laptop",
+        "flat-lay",
+        "top-down"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-31T06:53:10.251Z",
+      "sourceEtag": "f79508b236af26d7a9231d29e060202e"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-31T06:53:10.251Z"
+  }
+}

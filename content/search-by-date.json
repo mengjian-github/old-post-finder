@@ -1,0 +1,632 @@
+{
+  "title": "Twitter Search by Date – Free Query Builder | Old Post Finder",
+  "description": "Pick a start and end date and get a ready since:/until: search link for X. The end date is included, leap days are handled. Free, no login, no limit.",
+  "h1": "Twitter Search by Date",
+  "heroText": "Type the first day and the last day you want, and this page does the twitter search by date arithmetic for you: one finished query plus a link that opens it on X. The last day you type is the last day included, so the builder writes until: as the following day. The query is written in your browser with no login and no daily limit, so nothing leaves your device until you press the link.",
+  "ctas": [
+    {
+      "label": "Build my date query",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Copy the query and open it on X",
+      "href": "https://x.com/search",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "date-search-builder",
+      "title": "What this date builder gives you",
+      "body": "This page runs the date half of the builder: you name a window of days, and it returns the finished query and a link that opens that search on X. Four shortcuts do most of the work, because a twitter search by date is almost always a month, a year, a single day or one leap day.",
+      "steps": [
+        {
+          "title": "Set the two dates",
+          "body": "Choose the first day you want to see and the last day you want to see. A single day, a month, a whole year or a 29 February window can be filled from the shortcuts when the dates are already in your head."
+        },
+        {
+          "title": "Add what you are looking for",
+          "body": "An account, a keyword or a quoted phrase narrows the window further. Engagement and media filters expand from the same panel, and none of them is required for a date-only search."
+        },
+        {
+          "title": "Check the preview",
+          "body": "As soon as one date is set, the preview line shows the query exactly as X will read it, with since: first and until: second. A backwards range is called out here rather than becoming a search that returns nothing."
+        },
+        {
+          "title": "Copy the query or open it on X",
+          "body": "The preview follows the fields as you type. Copy the query to paste into a search bar, or press the link to open the finished search in a new tab."
+        },
+        {
+          "title": "Reset and start another window",
+          "body": "One click clears the dates and the words. Nothing is remembered between windows, so the next search never inherits a filter you forgot about."
+        },
+        {
+          "title": "Come back with a phrase",
+          "body": "A search made for a slogan or a product name gets its quotation marks added for you, so the result stays one phrase instead of a pile of separate words."
+        },
+        {
+          "title": "Keep the window as you go",
+          "body": "Copy the query into a notes app with the label of the day you made it; the same query run in a month should return the same posts, because nothing in it is relative to today."
+        },
+        {
+          "title": "One query per window",
+          "body": "A twitter search by date answers one date range at a time. Two quarters are two searches, and that is how the batch tool on the home page arranges a longer sweep: the [advanced search builder](/) holds the account and keyword fields this page leaves empty."
+        }
+      ]
+    },
+    {
+      "id": "how-since-until-work",
+      "title": "How since: and until: work",
+      "body": "Two operators do the date work in X's own search: since: names the first day included and until: names the day it stops. The X help centre lists them among the filters of [advanced search on X](https://help.x.com/en/using-x/x-advanced-search), beside words, accounts and places.",
+      "items": [
+        {
+          "title": "Dates are read in UTC",
+          "body": "X draws the day boundaries in UTC, so a late-evening post on the west coast can land on the following UTC day and slip across the edge of your window."
+        },
+        {
+          "title": "No space after the colon",
+          "body": "since:2026-02-20 works and since: 2026-02-20 does not. A space or a stray slash makes the operator quietly fail."
+        },
+        {
+          "title": "One format only",
+          "body": "The date is written YYYY-MM-DD. June 15 2024 and 06/15/2024 are treated as plain words, not as dates."
+        },
+        {
+          "title": "A date alone finds nothing",
+          "body": "The operators have to ride with a word, a phrase or an account. A bare since:2026-01-01 until:2026-02-01 returns an error rather than a timeline."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Narrow before you widen",
+          "body": "Try a month, then a quarter, then a year. Each widening check tells you whether the earlier empty result came from the dates or from the words, which is the only quick way to tell the two apart."
+        },
+        {
+          "title": "Read the results newest first",
+          "body": "A finished search can be sorted newest or by relevance; on a date window the newest-first order usually matches how you read a timeline."
+        },
+        {
+          "title": "Dates stack with everything else",
+          "body": "A date pair can be combined with an account, a phrase, an excluded word or an engagement floor in one query; the pieces are joined by single spaces and the operators do not fight each other."
+        },
+        {
+          "title": "Two date shapes exist",
+          "body": "A plain day is YYYY-MM-DD; a minute-level form adds a time and a UTC marker. The builder writes the plain day, which covers every calendar window a person names."
+        },
+        {
+          "title": "Put the two dates in one query",
+          "body": "A search can carry a single date as well as a pair. since: alone means an open window reaching up to now, and until: alone means everything before a day; the builder refuses both sides empty because the operator pair would search for nothing at all."
+        },
+        {
+          "title": "Add a term so the dates have something to bite",
+          "body": "A bare date pair returns an error, so the repair is a word that appears in the posts you remember. If you have no words, try the account instead: an account plus a window is a complete search. The [advanced search builder](/) keeps the account, phrase and exclude fields this page leaves collapsed."
+        },
+        {
+          "title": "Combine the dates with an account or a phrase",
+          "body": "Order inside the query is free: from:nasa since:2019-01-01 until:2019-02-01 and since:2019-01-01 until:2019-02-01 from:nasa ask the same question. The builder writes the start first, the subject second and the filters after it, so the line stays readable and a copied query is easy to check."
+        }
+      ],
+      "table": {
+        "caption": "What X makes of each undated subject term",
+        "columns": [
+          "You type",
+          "X reads it as"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "from:nasa",
+              "posts written by @nasa"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "subject-from",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://api.sorsa.io/blog/twitter-search-by-date"
+          },
+          {
+            "cells": [
+              "\"climate change\"",
+              "that exact phrase, in that order"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "subject-phrase",
+            "evidenceRefs": [
+              "ev_185"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://www.teachthought.com/technology/how-to-search-for-tweets-by-date"
+          },
+          {
+            "cells": [
+              "climate -policy",
+              "the word climate, without the word policy"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "subject-exclude",
+            "evidenceRefs": [
+              "ev_155"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://fedica.com/blog/x-advanced-search"
+          },
+          {
+            "cells": [
+              "min_faves:100",
+              "posts with at least 100 likes"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "subject-faves",
+            "evidenceRefs": [
+              "ev_156"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://okara.ai/blog/x-advanced-search"
+          },
+          {
+            "cells": [
+              "filter:media",
+              "posts that contain a photo or a video"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "subject-media",
+            "evidenceRefs": [
+              "ev_185"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://www.teachthought.com/technology/how-to-search-for-tweets-by-date"
+          },
+          {
+            "cells": [
+              "lang:en",
+              "posts in English"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "subject-lang",
+            "evidenceRefs": [
+              "ev_155"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://fedica.com/blog/x-advanced-search"
+          },
+          {
+            "cells": [
+              "-filter:replies",
+              "posts that are not replies"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "subject-no-replies",
+            "evidenceRefs": [
+              "ev_155"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://fedica.com/blog/x-advanced-search"
+          },
+          {
+            "cells": [
+              "to:openai",
+              "posts addressed to @openai"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "subject-to",
+            "evidenceRefs": [
+              "ev_155"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://fedica.com/blog/x-advanced-search"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked date searches",
+      "body": "Each row below was built the way the tool builds it: your dates in, one query out, then the same query percent-encoded for the address bar. None of them is prefilled on the page, so you can run the same window yourself.",
+      "steps": [
+        {
+          "title": "Read the NASA row",
+          "body": "January has 31 days. until: stops before its own date, so the day after 31 January is the value that keeps the last day inside the results. The query has one space between the account and the date, and the link shows both as %20."
+        },
+        {
+          "title": "Read the climate row",
+          "body": "The phrase keeps its quotation marks through encoding, because %22 is the same character. The space inside the phrase becomes %20 as well, and X still reads the two words as one exact phrase."
+        },
+        {
+          "title": "Read the year-crossing row",
+          "body": "30 December to 2 January is four days in two calendar years, and the operator pair does not care: since: takes the earlier date and until: takes the day after the later one. Nothing special has to be written for New Year's Eve."
+        },
+        {
+          "title": "Read the leap-day row",
+          "body": "29 February 2028 is followed by 1 March, not by 30 February. A window that includes the leap day simply writes the next calendar day, and the builder does that arithmetic for you."
+        },
+        {
+          "title": "Read the single-handle row",
+          "body": "from:TheVerge needs no @ and no space after the colon. February 2023 ends on the 28th, so the exclusive value is 1 March, not 1 February."
+        },
+        {
+          "title": "Check your own output",
+          "body": "Paste your finished link into a browser while signed in to X. If the results start on the day you typed and stop on it too, the inclusiveness worked; if the last day is missing, the until value is a day short."
+        },
+        {
+          "title": "Estimate the second window",
+          "body": "When the first window comes back thin, move the end date a week or two later and rebuild rather than retyping the whole query from scratch. The days already inside the first window stay covered, so only the new stretch has to be read."
+        },
+        {
+          "title": "Hand-check a query before you trust the link",
+          "body": "Read the query as plain words. Both dates should be four digits, a hyphen, two digits and two digits; the until value should be the day after the last date you wanted; the account should carry a colon and no space. If all three check out, the encoded link differs only in punctuation."
+        }
+      ],
+      "table": {
+        "caption": "Five windows, the query each produces, and the link that opens it",
+        "columns": [
+          "Input",
+          "Query",
+          "Encoded link"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "from:nasa, 2019-01-01 to 2019-01-31",
+              "from:nasa since:2019-01-01 until:2019-02-01",
+              "https://x.com/search?q=from%3Anasa%20since%3A2019-01-01%20until%3A2019-02-01"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "example-nasa-january",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://api.sorsa.io/blog/twitter-search-by-date"
+          },
+          {
+            "cells": [
+              "\"climate change\", 2023-05-01 to 2023-05-31",
+              "\"climate change\" since:2023-05-01 until:2023-06-01",
+              "https://x.com/search?q=%22climate%20change%22%20since%3A2023-05-01%20until%3A2023-06-01"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "example-climate-may",
+            "evidenceRefs": [
+              "ev_185"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://www.teachthought.com/technology/how-to-search-for-tweets-by-date"
+          },
+          {
+            "cells": [
+              "flight delay, 2024-12-30 to 2025-01-02",
+              "flight delay since:2024-12-30 until:2025-01-03",
+              "https://x.com/search?q=flight%20delay%20since%3A2024-12-30%20until%3A2025-01-03"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "example-year-roll",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://api.sorsa.io/blog/twitter-search-by-date"
+          },
+          {
+            "cells": [
+              "29 February only, 2028",
+              "since:2028-02-29 until:2028-03-01",
+              "https://x.com/search?q=since%3A2028-02-29%20until%3A2028-03-01"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "example-leap-day",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://api.sorsa.io/blog/twitter-search-by-date"
+          },
+          {
+            "cells": [
+              "@TheVerge, 2023-02-01 to 2023-02-28",
+              "from:TheVerge since:2023-02-01 until:2023-03-01",
+              "https://x.com/search?q=from%3ATheVerge%20since%3A2023-02-01%20until%3A2023-03-01"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "example-theverge-february",
+            "evidenceRefs": [
+              "ev_184"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://api.sorsa.io/blog/twitter-search-by-date"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "date-boundaries",
+      "title": "Why the end date needs the next day",
+      "body": "The single rule behind most empty results is that until: is exclusive. To include 31 May you write until:2024-06-01, and a single twitter search by date window is a since: and an until: that sit one day apart.",
+      "items": [
+        {
+          "title": "A single day",
+          "body": "since:2026-02-20 until:2026-02-21 returns 20 February and nothing after it."
+        },
+        {
+          "title": "A whole month",
+          "body": "The first of the month and the first of the next month cover it exactly, including the long and short months."
+        },
+        {
+          "title": "A window that crosses a year",
+          "body": "A start in December and an end in January needs no special handling; the four-digit year on each date does the work."
+        },
+        {
+          "title": "The leap day",
+          "body": "A range that ends on 28 February 2028 stops before the 29th only if the until value is the 29th; the builder derives the next day from the calendar rather than adding 30 to the day number."
+        },
+        {
+          "title": "The floor of every range",
+          "body": "X's search reaches back to March 2006, when the site began. The earliest posts of the platform bound how far back a twitter search by date window can go, whatever dates the fields accept."
+        },
+        {
+          "title": "Turn a remembered week into two dates",
+          "body": "Work one direction only. Name the day or the month you remember, then decide how far on either side it may sit and write those two dates as the start and end. A window of seven days around a Sunday post is easier to check than an open range."
+        },
+        {
+          "title": "Reading a result page",
+          "body": "Results arrive newest first, so the newest post at the top is your end date and the oldest at the bottom sits near your start. When the bottom of the page stops years short of your start, that is the moment to split."
+        },
+        {
+          "title": "The second the window opens and closes",
+          "body": "Each day starts at midnight UTC and runs to the next midnight. A post timestamped 23:59 belongs to that day; one stamped 00:00 belongs to the day after, which is why a window on the west coast can seem to lose its last evening."
+        },
+        {
+          "title": "When a date is too old to reach",
+          "body": "Pick a year after 2006 and widen slowly. A window that ends before the site's first posts cannot return anything, and one that starts there and ends today is far past what a single twitter search by date page shows, so quarter by quarter wins."
+        }
+      ],
+      "steps": [
+        {
+          "title": "An empty result",
+          "body": "Retype as text: since:2026-01-01 until:2026-01-01. The gap is one day too short, so drop a day or add one at the end of the range."
+        },
+        {
+          "title": "Results stop a day early",
+          "body": "The day you wanted last is missing because until: equals it. Move until to the next calendar day and re-run."
+        },
+        {
+          "title": "Results try to include a day you did not mean",
+          "body": "The other direction of the same slip: since: points at the day you want, while until: points at a later day that should not be inside."
+        },
+        {
+          "title": "Nonsense words",
+          "body": "A search for since:Feb-2026 spills the word Feb into the query and X answers with results about February rather than a date window. Dates inside the operator use digits only."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What this page will not do",
+      "body": "The tool writes queries and links; it never fetches posts, so you are not watching a harvest of your own order or anyone else's timeline. Running the search is the one step you take on X, in a tab you are signed into.",
+      "items": [
+        {
+          "title": "The query is a text",
+          "body": "What you get is a string and an address, not a result set. Counting, sorting and exporting the posts behind that search is outside this page."
+        },
+        {
+          "title": "Nothing is stored",
+          "body": "No query leaves your browser until you open the link. Nothing is written to a server, and no account is required to build or copy a query."
+        },
+        {
+          "title": "Filters stay optional",
+          "body": "Minimum likes, minimum reposts, media and replies are extra words in the query; a search made of dates alone is valid and often the right first try."
+        },
+        {
+          "title": "Results are capped by X",
+          "body": "A wide window can climb past the number of posts one search shows, so a year of a busy account may need splitting into months or quarters, one twitter search by date at a time."
+        },
+        {
+          "title": "A whole run at once",
+          "body": "Twenty-five accounts or years at once is a batch, a paid extra on [pricing](/pricing/). If the window you want sits far back, [old tweet finder](/old-tweet-finder/) starts you on the same dates."
+        },
+        {
+          "title": "Retry without the extra word",
+          "body": "If a range returns nothing, run the same dates without the keyword or filter. A typo in the query is a more common cause of zero results than the range itself."
+        },
+        {
+          "title": "A wrong format is read as text",
+          "body": "A date written the wrong way round is treated as a word, so the search quietly returns a handful of unrelated posts, or none at all."
+        },
+        {
+          "title": "No account is created here",
+          "body": "The builder does not sign anyone in, which is why it can run with no login at all; the one signed-in session on X is where the results come from."
+        },
+        {
+          "title": "Copy the link, not the words",
+          "body": "The text of a query pasted into a chat or a note is a record of what you searched, not a live link. Copy the address itself when you want someone else to open the same window in one click."
+        },
+        {
+          "title": "Private accounts stay private",
+          "body": "A date window on an account whose posts are protected returns only what that account lets the public see. The builder cannot change that and does not try."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Split a long window yourself",
+          "body": "Two years of a chatty account is a lot of posts. The query will not complain, but X will show you the most recent matches, so halves and quarter-year cuts get closer to the bottom of the archive."
+        },
+        {
+          "title": "Save the search",
+          "body": "An account can keep a search as a saved item on X for later; this page does not write to that list, and nothing on this page needs a login to be used."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why does the link say until: February 1 when my last day is January 31?",
+      "answer": "Because until: is exclusive. The value is the first day left out, not the last day kept. Writing the day after your end date is exactly what puts January 31 in the results; writing January 31 would leave that day out."
+    },
+    {
+      "question": "Is there a way to search by date without signing in to X?",
+      "answer": "The date builder does not ask for an account: you can build the query, copy it and check the link without logging in. Running the search on X does require a signed-in session, which is why the tool writes the query so you can take it there in one click."
+    },
+    {
+      "question": "What do I type for a single day?",
+      "answer": "Put the day in the start field and leave the end field on that same day; the query will span from that date to the day after. A single 20 February 2026 becomes since:2026-02-20 until:2026-02-21."
+    },
+    {
+      "question": "Does a date range work on the X mobile app?",
+      "answer": "The operators work in the app's search bar and in a mobile browser, even though the desktop-style advanced search form is not there. Copy the query into the app and it behaves the same as the link."
+    },
+    {
+      "question": "Can I download the results as a file?",
+      "answer": "The page gives you a query and a link, not a copy of the posts, so there is nothing to download. [Old Post Finder's old tweet finder](/old-tweet-finder/) takes the same dates and its paid plans add batch generation and a csv export, while the builder here stays free."
+    },
+    {
+      "question": "Why did my search only return posts from one side of midnight?",
+      "answer": "X reads the date boundaries in UTC. A post made late in the evening on the west coast can fall on the next UTC day, so it belongs to the next date window. Shift the window by one day to see it from the other side."
+    },
+    {
+      "question": "What happens if the end date is earlier than the start date?",
+      "answer": "That range is rejected with a plain message instead of being turned into a query, because since: and until: would then point the wrong way and the search would answer with nothing. Swap the two dates and press build again."
+    },
+    {
+      "question": "Does my browser keep which dates I used last time?",
+      "answer": "No. The fields start empty on every visit, so you retype a window or paste it back from your notes. That also means a window you half filled yesterday cannot slip into today's search."
+    },
+    {
+      "question": "Can the start date be left blank?",
+      "answer": "Yes, and you get a query that runs from the beginning of X's archive up to the day before your end date. A date search with both sides empty is refused, because the date operators need at least one bound."
+    },
+    {
+      "question": "Can I search several separate windows in one go?",
+      "answer": "No. One query carries one pair of dates. Run the windows one after the other, or put a list of accounts and years through batch generation to produce the links together, then keep the columns you need in a csv export."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://oldpostfinder.com/twitter-search-by-date/#app",
+        "name": "Old Post Finder – Twitter Search by Date",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web browser",
+        "url": "https://oldpostfinder.com/twitter-search-by-date/",
+        "description": "Turn a start and end date into a since:/until: search query and a link that opens it on X.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@id": "https://oldpostfinder.com/#organization"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://oldpostfinder.com/twitter-search-by-date/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why does the link say until: February 1 when my last day is January 31?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because until: is exclusive. The value is the first day left out, not the last day kept. Writing the day after your end date is exactly what puts January 31 in the results; writing January 31 would leave that day out."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a way to search by date without signing in to X?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The date builder does not ask for an account: you can build the query, copy it and check the link without logging in. Running the search on X does require a signed-in session, which is why the tool writes the query so you can take it there in one click."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do I type for a single day?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Put the day in the start field and leave the end field on that same day; the query will span from that date to the day after. A single 20 February 2026 becomes since:2026-02-20 until:2026-02-21."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a date range work on the X mobile app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The operators work in the app's search bar and in a mobile browser, even though the desktop-style advanced search form is not there. Copy the query into the app and it behaves the same as the link."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I download the results as a file?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The page gives you a query and a link, not a copy of the posts, so there is nothing to download. Old Post Finder's old tweet finder takes the same dates and its paid plans add batch generation and a csv export, while the builder here stays free."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why did my search only return posts from one side of midnight?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "X reads the date boundaries in UTC. A post made late in the evening on the west coast can fall on the next UTC day, so it belongs to the next date window. Shift the window by one day to see it from the other side."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if the end date is earlier than the start date?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "That range is rejected with a plain message instead of being turned into a query, because since: and until: would then point the wrong way and the search would answer with nothing. Swap the two dates and press build again."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does my browser keep which dates I used last time?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The fields start empty on every visit, so you retype a window or paste it back from your notes. That also means a window you half filled yesterday cannot slip into today's search."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can the start date be left blank?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, and you get a query that runs from the beginning of X's archive up to the day before your end date. A date search with both sides empty is refused, because the date operators need at least one bound."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I search several separate windows in one go?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. One query carries one pair of dates. Run the windows one after the other, or put a list of accounts and years through batch generation to produce the links together, then keep the columns you need in a csv export."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://oldpostfinder.com/twitter-search-by-date/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Old Post Finder",
+            "item": "https://oldpostfinder.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Twitter Search by Date",
+            "item": "https://oldpostfinder.com/twitter-search-by-date/"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Cookie Policy | Old Post Finder",
+  "description": "Which cookies and browser storage Old Post Finder uses, why they are there, and how to clear them in a moment.",
+  "h1": "Old Post Finder cookie policy",
+  "heroText": "Old Post Finder uses as little storage as a search tool can. There is no advertising or analytics cookie on the site.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "storage-we-use",
+      "title": "What the site stores on your device",
+      "body": "Three kinds of storage, each with one job.",
+      "items": [
+        {
+          "title": "Browser storage for your work",
+          "body": "Saved templates, Pro settings and draft queries are kept in your browser's local storage so a query survives a refresh. Nothing in it leaves your device."
+        },
+        {
+          "title": "Session and sign-in cookie",
+          "body": "A session cookie keeps you signed in if you buy a plan. It expires when you sign out or the browser closes."
+        },
+        {
+          "title": "Payment provider cookie",
+          "body": "When you reach checkout, the payment provider sets a cookie to complete the charge. Its own policy explains that cookie."
+        }
+      ]
+    },
+    {
+      "id": "managing-cookies",
+      "title": "Managing them",
+      "body": "You can remove all of it whenever you like.",
+      "items": [
+        {
+          "title": "Clear site data",
+          "body": "In your browser settings, choose site data for oldpostfinder.com and delete it. Saved templates go with it."
+        },
+        {
+          "title": "Anonymous browsing",
+          "body": "The free builder works with cookies blocked. Only sign-in and checkout need the session cookie."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do you use analytics or advertising cookies?",
+      "answer": "No. Old Post Finder runs no third-party advertising or analytics script, and we do not build a profile of what you search."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Old Post Finder",
+            "item": "https://oldpostfinder.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cookie policy",
+            "item": "https://oldpostfinder.com/cookies/"
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "name": "Old Post Finder cookie policy",
+        "url": "https://oldpostfinder.com/cookies/"
+      }
+    ]
+  }
+}

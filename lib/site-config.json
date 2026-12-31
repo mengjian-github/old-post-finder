@@ -1,0 +1,1945 @@
+{
+  "title": "Twitter Advanced Search Builder – Free, No Login | Old Post Finder",
+  "description": "Build a Twitter advanced search query in seconds: @account, exact phrase, exclusions, from/to dates, min faves. Copy it or open x.com/search. Free, no login.",
+  "brandName": "Old Post Finder",
+  "domain": "oldpostfinder.com",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Twitter Advanced Search Builder – Free, No Login | Old Post Finder",
+      "description": "Build a Twitter advanced search query in seconds: @account, exact phrase, exclusions, from/to dates, min faves. Copy it or open x.com/search. Free, no login.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Search Builder",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "7355a8ed5f2e91c430e9bcea0c07888ab99a14efe38806ca15dc42a63076e57a",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:2339735c2c0ec04b157c30ea647321df3719023f2694e8a5c2faa7be7965996d",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/twitter-search-by-date/",
+      "contentKey": "search-by-date",
+      "title": "Twitter Search by Date – Free Query Builder | Old Post Finder",
+      "description": "Pick a start and end date and get a ready since:/until: search link for X. The end date is included, leap days are handled. Free, no login, no limit.",
+      "index": true,
+      "canonical": "/twitter-search-by-date/",
+      "navLabel": "Search by Date",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/twitter-search-by-date/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b39dc604d61ef0fdaedef14e3e2817e06ddd6e37412bd3ad333191856d366876",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:f388a2b331cdddb84c540f4533427707633e3f1d0def97349567ad16d1775119",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/old-tweet-finder/",
+      "contentKey": "old-tweet-finder",
+      "title": "Old Tweet Finder – Find Old Tweets on X by Date | Old Post Finder",
+      "description": "Find old tweets from any @account by year or date range. Get ready-to-open X search links, copy them, or export a batch to CSV with Pro. Free, no login.",
+      "index": true,
+      "canonical": "/old-tweet-finder/",
+      "navLabel": "Old Tweet Finder",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/old-tweet-finder/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "eedd919f143ae07a564c1a444713cf308c4a6f2c25335dd35faed3bcffc1c43a",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:457c8cde80f58a4cd0c1e22c2e4acf72b6d0069a269968b10bc82871a6c59d37",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Old Post Finder Pricing: Free Builder, Pro, Studio & 7-Day Pass",
+      "description": "Every plan turns your handle, keyword, date range and filters into one working search link. Free single searches, Pro and Studio for saved templates and batch runs.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "cbb8fc36879bdc0687af871421fbdfe9a1d73bfecf47b0a62f4850e5332182c5",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:31baac7fa5a756d7f5f58608e896cfb311d7cc8452a85521b6769ba508b60e03",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Old Post Finder",
+      "description": "Write to the owner of Old Post Finder about a search link that looks wrong, a missing feature, a Pro or Studio charge, or a privacy request.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact Old Post Finder",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "8d31382db2baf38d409e77acf999c6f72be9e80f47f03fbe8d5049d9ecec8587",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:f402ebd81786a8f257b236453449f016b0adda47cc94d813b37e5b2254b4c536",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy | Old Post Finder",
+      "description": "What Old Post Finder stores in your browser, what the contact form keeps for the owner, and what the site never does with your searches.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy Policy | Old Post Finder",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "bef80eb130aeb6e4eb7b7598e27247dce02e2a82c818e754fbcde123c87f6c56",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:9673fe591e214baa12677b84e44c09be00c977418b77a0dfc2cf2f9e2d5253f8",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use | Old Post Finder",
+      "description": "The terms for using Old Post Finder: what the tool does, what it does not promise, and the rules for paid plans in plain language.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms of Use | Old Post Finder",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "22824d982175508c1524a57fe3b63a26e3da021a4045872f9e093a50d1cdde57",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:69494b0e8bda49f29b354caf057c88b5abac7b81ed5d0d61176df93e9bb512c7",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy | Old Post Finder",
+      "description": "Which cookies and browser storage Old Post Finder uses, why they are there, and how to clear them in a moment.",
+      "index": true,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Policy | Old Post Finder",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "542c91d0fb056a7149a061313e77676fa89483a3e3dde4fd44d17f5015e74b65",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:783e5b0f849e96b3137f70cbe258c0be0caa13df9a344b44f2c7e9d1ed1f69bf",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund & Cancellation Policy | Old Post Finder",
+      "description": "How to cancel Pro, Studio or the 7-Day Batch Pass, when a refund is due, and what to send with your request.",
+      "index": true,
+      "canonical": "/refund/",
+      "navLabel": "Refund & Cancellation Policy | Old Post Finder",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "fe093e1dbc207a35a3ed538b3a84951480dd5e9a9896d940983db7b3aba49d4e",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:fcb904b9bf3fef39778e098fd5ab53b80e0f8e1c8d9dd8ae1d787a839fcac539",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Search Builder",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
+  "navGroups": [
+    {
+      "label": "Guides",
+      "items": [
+        {
+          "label": "Search by Date",
+          "href": "/twitter-search-by-date/"
+        },
+        {
+          "label": "Old Tweet Finder",
+          "href": "/old-tweet-finder/"
+        }
+      ]
+    }
+  ],
+  "navMore": [],
+  "design": {
+    "background": "#f8edef",
+    "surface": "#ffffff",
+    "text": "#17131a",
+    "accent": "#a8142f",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [
+      "hero",
+      "tool",
+      "statusstrip",
+      "prose",
+      "how-the-builder-works",
+      "worked-examples",
+      "operators-cheatsheet",
+      "limits-and-login-media",
+      "faq",
+      "actions-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      "",
+      ""
+    ],
+    "typeScale": 1.25,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 68,
+    "maxWidth": 1180,
+    "colors": {
+      "background": "#f8edef",
+      "surface": "#ffffff",
+      "text": "#17131a",
+      "accent": "#a8142f",
+      "secondary": "#40525c",
+      "gradient": {
+        "angle": 180,
+        "from": "#eed3d8",
+        "to": "#e0acb5"
+      },
+      "font": "\"Karla\", \"Helvetica Neue\", Arial, sans-serif",
+      "headingFont": "\"Besley\", Georgia, \"Times New Roman\", serif"
+    },
+    "variantDefaults": {
+      "hero": "",
+      "tool": "",
+      "statusStrip": "",
+      "prose": "",
+      "cards": "",
+      "steps": "",
+      "table": "",
+      "faq": "",
+      "actions": "",
+      "media": "",
+      "input": "",
+      "primary": ""
+    },
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.95,
+        "group": 1.05,
+        "section": 1.2
+      },
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.9,
+        "distance": 0.7,
+        "ease": "cubic-bezier(0.2,0,0,1)"
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "The last day stays in.",
+      "lede": "Turn a handle, a phrase and two dates into one X search link that keeps your last day inside."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "常规左中右单行页眉，铺在卡米恩场上：左端 32px 白色跨日步进线方标与 'Old Post Finder' 字标回首页"
+        },
+        {
+          "type": "group",
+          "variant": "卡米恩场 #7C0D22 自页眉下连续铺到短答底，内部只有一行题名、一整块白色仪器卡、贴卡底的状态行与卡下短答",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "只渲染冻结 H1 一行 'Twitter Advanced Search Builder'，白色 Besley 600",
+              "emphasis": "lead"
+            },
+            {
+              "type": "tool",
+              "variant": "横贯内容宽的白色仪器卡（#FFFFFF、2px #8E1128 外缘、14px 圆角、24px 内边距），data-sp",
+              "capability": "query-builder"
+            },
+            {
+              "type": "statusStrip",
+              "variant": "贴仪器卡底边的一行 role=status 活文本，无胶囊框：空闲写 'Type an account, a word"
+            },
+            {
+              "type": "prose",
+              "variant": "卡米恩场内的冻结 opening 短答，白字 68 字符行宽、行高 1.65；保留原文 'Search tweets b",
+              "emphasis": "normal"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "variant": "阅读弧第一跨：左宽右窄，两栏共享上缘",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "整组落在浅玫 #FBEDF0 平涂色阶块上（14px 圆角）；十条题文行两列排布（手机单列），Besley 600 20",
+                  "source": "how-the-builder-works"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "七拍编号示例：与正文同字号的卡米恩普通数字不补零、不加框，标题在上、一句正文在下；每拍引号里的 Output 查询用等宽",
+                  "source": "worked-examples"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "variant": "白色平涂块（14px 圆角）把这一节从浅玫阅读底上抬起，无描边",
+          "children": [
+            {
+              "type": "cards",
+              "variant": "十条算符题文行两列排布（手机单列）：标题 20px、正文 17px；只在字面算符上用等宽字；正文内指向 /twitter",
+              "source": "operators-cheatsheet"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "六条无框题文行，单列 68 字符行宽；每条正文内保留原文链接与带下划线的引用文字。",
+                  "source": "limits-and-login"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "media",
+                  "variant": "栏宽图版 /images/phone-search-session.png（10px 圆角、无描边无阴影），图注 14p",
+                  "source": "limits-and-login"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "variant": "九组问答为单列原生 details/summary：问在上答在下，无卡片框、无分割线、无底色；summary ≥48px",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "全页唯一收尾带：深酒红 #3B0710 平涂块（14px 圆角）横贯内容宽，左端一枚 2px 白色步进线端点；内放唯一一"
+        },
+        {
+          "type": "footer",
+          "variant": "深酒红 #3B0710 页脚，与收尾带同色、以留白分开：左列白色方标、字标与 footer_note，右列按 foote"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/twitter-search-by-date/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "同首页页眉，本页 'Search by Date' 标为当前页。"
+          },
+          {
+            "type": "group",
+            "variant": "卡米恩场承托题名、日期预置的仪器卡、状态行与短答",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "只渲染冻结 H1 一行 'Twitter Search by Date'，白色 Besley 600 贴内容左缘。",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "同一块白色仪器卡，按本页预置：Since date 与 Until date (inclusive) 两枚日期字段与四枚",
+                "capability": "query-builder"
+              },
+              {
+                "type": "statusStrip",
+                "variant": "贴卡底一行 role=status：空闲说明要选两个日期，成功报 since 与被算进的最后一天，错误点名倒置的日期。"
+              },
+              {
+                "type": "prose",
+                "variant": "卡米恩场内的冻结 opening 段（白字 68 字符），保留 'Build my date query' 与 'Cop",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "variant": "八拍编号说明两列排布（手机单列）：卡米恩色普通数字不补零，标题在上说明在下；其中提到预览的拍子用等宽字显示一条把结束日写",
+            "source": "date-search-builder"
+          },
+          {
+            "type": "steps",
+            "variant": "四拍要点单列 68 字符行宽，正文内指向 X 官方高级搜索页的链接保留为带下划线文字。",
+            "source": "how-since-until-work"
+          },
+          {
+            "type": "steps",
+            "variant": "七拍实例之后接本节真表格（Input / Query / Encoded link 三列）：表头下一条 2px 墨线、偶",
+            "source": "worked-examples"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "四拍错误写法（标题点名症状）接九条边界题文行，单列排布；每条里的 since:/until: 用等宽字。",
+                    "source": "date-boundaries"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "两条拒绝事项接十条诚实的边界题文行，整组落在浅玫 #FBEDF0 平涂块上，无描边。",
+                    "source": "limits"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "把本页冻结文案自带的问答渲染为单列原生 details/summary（不另立来源字段）：问 Besley 600 20"
+          },
+          {
+            "type": "actions",
+            "variant": "深酒红 #3B0710 收尾带，唯一白字下划线链接 'Build my date query'（href=#tool）。"
+          },
+          {
+            "type": "footer",
+            "variant": "同首页页脚。"
+          }
+        ]
+      }
+    },
+    "/old-tweet-finder/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "同首页页眉，本页 'Old Tweet Finder' 标为当前页。"
+          },
+          {
+            "type": "group",
+            "variant": "卡米恩场承托题名、账号乘年份预置的仪器卡、状态行与短答",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "只渲染冻结 H1 一行 'Old Tweet Finder'，白色 Besley 600 贴内容左缘。",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "同一块白色仪器卡，按本页预置：Account (@handle) 与年份快捷最先并加宽（年份钮写入 since:YYYY",
+                "capability": "query-builder"
+              },
+              {
+                "type": "statusStrip",
+                "variant": "贴卡底一行 role=status：空闲说明要一个账号和一个年份，成功报 from:handle since:YYYY-"
+              },
+              {
+                "type": "prose",
+                "variant": "卡米恩场内的冻结 opening 段（白字 68 字符），保留 'Build a query for this acco",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "variant": "四拍做法接六条账号锚点题文行；拍号用卡米恩普通数字，标题在上说明在下。",
+            "source": "find-old-tweets"
+          },
+          {
+            "type": "steps",
+            "variant": "三条实例之后接本节真表格（Question / Query written / What opens on X 三列）：",
+            "source": "worked-examples"
+          },
+          {
+            "type": "cards",
+            "variant": "六条诚实边界题文行整组落在浅玫 #FBEDF0 平涂块上，无描边；每条保留原文链接。",
+            "source": "what-it-cannot-find"
+          },
+          {
+            "type": "faq",
+            "variant": "本节 h2 与导语在上，随后六组问答为单列原生 details/summary，问 Besley 600 20px、答",
+            "source": "faq"
+          },
+          {
+            "type": "cards",
+            "variant": "九条日期窗口题文行落在白色平涂块上，两列排布（手机单列）；正文里的 since:/until: 用等宽字。",
+            "source": "date-windows"
+          },
+          {
+            "type": "tool",
+            "variant": "本节的标题、导语与四拍做法在上，其下嵌第二个工具面（浅玫 #FBEDF0 平涂块、10px 圆角）：账号多行输入、Fir",
+            "source": "batch-by-account-and-year",
+            "capability": "batch-builder"
+          },
+          {
+            "type": "cards",
+            "variant": "七条症状与修法题文行：标题即症状、一句正文给修法，两列排布（手机单列）。",
+            "source": "troubleshooting"
+          },
+          {
+            "type": "cards",
+            "variant": "四条链接边界题文行落在浅玫 #FBEDF0 平涂块上。",
+            "source": "what-the-link-does"
+          },
+          {
+            "type": "actions",
+            "variant": "深酒红 #3B0710 收尾带，唯一白字下划线链接 'Build a query for this account'（h"
+          },
+          {
+            "type": "footer",
+            "variant": "同首页页脚。"
+          }
+        ]
+      }
+    },
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "同首页页眉，本页 'Pricing' 标为当前页，右端 Sign in 保留。"
+          },
+          {
+            "type": "group",
+            "variant": "卡米恩题名带：自页眉下铺到方案卡上缘，只放一行 H1 与冻结 opening 短答",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "只渲染冻结 H1 一行 'Old Post Finder pricing: free builder, Pro, Stu",
+                "emphasis": "lead"
+              },
+              {
+                "type": "prose",
+                "variant": "冻结 opening 段落白字 68 字符；opening 里的五条结账 CTA 由方案卡的按钮承载，题名带里不再重复一",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "kit 的 Plans 加 PlanCard：月/年切换开在月付；四张卡并排（1440 一屏内价格全见）Free / P",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "variant": "三行限制对照表：表头下 2px 墨线、偶行 #FBEDF0，Pro 列以浅玫平涂列底加 2px 左缘标出；手机重排为带列",
+            "source": "comparison"
+          },
+          {
+            "type": "faq",
+            "variant": "把本页冻结文案自带的五组账单问答渲染为单列原生 details/summary（不另立来源字段），问 Besley 60"
+          },
+          {
+            "type": "footer",
+            "variant": "同首页页脚。"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "同首页页眉，本页 'Contact' 标为当前页。"
+          },
+          {
+            "type": "group",
+            "variant": "卡米恩题名带：只放 H1 与冻结 opening 一句，把表单顶到眼前",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "只渲染冻结 H1 一行 'Contact Old Post Finder'，白色 Besley 600。",
+                "emphasis": "lead"
+              },
+              {
+                "type": "prose",
+                "variant": "冻结 opening 段（白字 68 字符）：站点由站主自己运营，消息进站主自己的收件箱。",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "四条题文行：标题点明要写的事、正文说明需要附上什么；保留指向 /refund/ 与 /privacy/ 的原文链接。",
+                    "source": "what-to-write"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "三条题文行整组落在浅玫 #FBEDF0 平涂块上。",
+                    "source": "what-we-cannot-help-with"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer",
+            "variant": "同首页页脚。"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "同首页页眉。"
+          },
+          {
+            "type": "group",
+            "variant": "卡米恩短题名带（只放一行 H1）",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "只渲染冻结 H1 一行 'Privacy Policy'，白色 Besley 600。",
+                "emphasis": "lead"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "单列阅读文档，68 字符行宽、层级只由字号与段距给出；列表项用无框题文行。",
+            "source": "what-is-stored"
+          },
+          {
+            "type": "prose",
+            "variant": "同一阅读列续排，末段保留原文链接，无图、无收尾带。",
+            "source": "what-we-do-not-do"
+          },
+          {
+            "type": "footer",
+            "variant": "同首页页脚。"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "同首页页眉。"
+          },
+          {
+            "type": "group",
+            "variant": "卡米恩短题名带（只放一行 H1）",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "只渲染冻结 H1 一行 'Terms of Use'，白色 Besley 600。",
+                "emphasis": "lead"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "单列阅读文档，68 字符行宽，段距一致；列表项用无框题文行。",
+            "source": "what-the-tool-does"
+          },
+          {
+            "type": "prose",
+            "variant": "同一阅读列续排，保留指向 /pricing/ 与 /refund/ 的原文链接。",
+            "source": "accounts-and-payments"
+          },
+          {
+            "type": "footer",
+            "variant": "同首页页脚。"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "同首页页眉。"
+          },
+          {
+            "type": "group",
+            "variant": "卡米恩短题名带（只放一行 H1）",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "只渲染冻结 H1 一行 'Cookie Policy'，白色 Besley 600。",
+                "emphasis": "lead"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "单列阅读文档，68 字符行宽；存储项沿用原文的键名，只在字面代码上用等宽字。",
+            "source": "storage-we-use"
+          },
+          {
+            "type": "prose",
+            "variant": "同一阅读列续排，保留原文链接。",
+            "source": "managing-cookies"
+          },
+          {
+            "type": "footer",
+            "variant": "同首页页脚。"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "同首页页眉。"
+          },
+          {
+            "type": "group",
+            "variant": "卡米恩短题名带（只放一行 H1）",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "只渲染冻结 H1 一行 'Refund and Cancellation Policy'，白色 Besley 600。",
+                "emphasis": "lead"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "单列阅读文档，68 字符行宽；三个小节共用一条左缘与同一段距。",
+            "source": "cancelling"
+          },
+          {
+            "type": "prose",
+            "variant": "同一阅读列续排，保留指向 /contact/ 的原文链接。",
+            "source": "refunds"
+          },
+          {
+            "type": "prose",
+            "variant": "同一阅读列末段，落在浅玫 #FBEDF0 平涂块上以示收束，无图。",
+            "source": "before-you-buy"
+          },
+          {
+            "type": "footer",
+            "variant": "同首页页脚。"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "常规左中右单行页眉，铺在卡米恩场上：左端 32px 白色跨日步进线方标与 'Old Post Finder' 字标回首页"
+          },
+          {
+            "type": "group",
+            "variant": "卡米恩场 #7C0D22 自页眉下连续铺到短答底，内部只有一行题名、一整块白色仪器卡、贴卡底的状态行与卡下短答",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "只渲染冻结 H1 一行 'Twitter Advanced Search Builder'，白色 Besley 600",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "横贯内容宽的白色仪器卡（#FFFFFF、2px #8E1128 外缘、14px 圆角、24px 内边距），data-sp",
+                "capability": "query-builder"
+              },
+              {
+                "type": "statusStrip",
+                "variant": "贴仪器卡底边的一行 role=status 活文本，无胶囊框：空闲写 'Type an account, a word"
+              },
+              {
+                "type": "prose",
+                "variant": "卡米恩场内的冻结 opening 短答，白字 68 字符行宽、行高 1.65；保留原文 'Search tweets b",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "阅读弧第一跨：左宽右窄，两栏共享上缘",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "整组落在浅玫 #FBEDF0 平涂色阶块上（14px 圆角）；十条题文行两列排布（手机单列），Besley 600 20",
+                    "source": "how-the-builder-works"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "七拍编号示例：与正文同字号的卡米恩普通数字不补零、不加框，标题在上、一句正文在下；每拍引号里的 Output 查询用等宽",
+                    "source": "worked-examples"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "variant": "白色平涂块（14px 圆角）把这一节从浅玫阅读底上抬起，无描边",
+            "children": [
+              {
+                "type": "cards",
+                "variant": "十条算符题文行两列排布（手机单列）：标题 20px、正文 17px；只在字面算符上用等宽字；正文内指向 /twitter",
+                "source": "operators-cheatsheet"
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "六条无框题文行，单列 68 字符行宽；每条正文内保留原文链接与带下划线的引用文字。",
+                    "source": "limits-and-login"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "栏宽图版 /images/phone-search-session.png（10px 圆角、无描边无阴影），图注 14p",
+                    "source": "limits-and-login"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "九组问答为单列原生 details/summary：问在上答在下，无卡片框、无分割线、无底色；summary ≥48px",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "全页唯一收尾带：深酒红 #3B0710 平涂块（14px 圆角）横贯内容宽，左端一枚 2px 白色步进线端点；内放唯一一"
+          },
+          {
+            "type": "footer",
+            "variant": "深酒红 #3B0710 页脚，与收尾带同色、以留白分开：左列白色方标、字标与 footer_note，右列按 foote"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "query-builder",
+      "title": "X search query builder with an inclusive end date",
+      "jtbd": "Turn @handle, keywords, exact phrase, excluded words, dates and optional min_faves, min_retweets, media and reply filters into one X search query plus its encoded x.com/search?q= link, writing an inclusive end date as until:next day.",
+      "inputs": [
+        {
+          "id": "account",
+          "kind": "text",
+          "label": "Account (@handle)",
+          "placeholder": "nasa or @nasa"
+        },
+        {
+          "id": "keywords",
+          "kind": "text",
+          "label": "Keywords",
+          "placeholder": "wildfire"
+        },
+        {
+          "id": "exact-phrase",
+          "kind": "text",
+          "label": "Exact phrase",
+          "placeholder": "drone spotted"
+        },
+        {
+          "id": "excluded-words",
+          "kind": "text",
+          "label": "Excluded words",
+          "placeholder": "retraction"
+        },
+        {
+          "id": "since",
+          "kind": "text",
+          "label": "Since date",
+          "placeholder": "YYYY-MM-DD"
+        },
+        {
+          "id": "until",
+          "kind": "text",
+          "label": "Until date (inclusive)",
+          "placeholder": "YYYY-MM-DD"
+        },
+        {
+          "id": "min-faves",
+          "kind": "number",
+          "label": "Min faves"
+        },
+        {
+          "id": "min-retweets",
+          "kind": "number",
+          "label": "Min retweets"
+        },
+        {
+          "id": "replies",
+          "kind": "select",
+          "label": "Replies",
+          "options": [
+            {
+              "value": "any",
+              "label": "Any"
+            },
+            {
+              "value": "exclude",
+              "label": "Exclude replies"
+            },
+            {
+              "value": "only",
+              "label": "Only replies"
+            }
+          ]
+        },
+        {
+          "id": "media",
+          "kind": "select",
+          "label": "Only posts with media",
+          "options": [
+            {
+              "value": "any",
+              "label": "Any"
+            },
+            {
+              "value": "media",
+              "label": "Posts with media"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "One X search query and its encoded x.com/search?q= link",
+        "description": "The visible query is the joined terms in this fixed order, separated by single spaces: plain keywords, from:handle, \"exact phrase\", -excluded words, filter:media, filter:replies, min_faves:N, min_retw"
+      },
+      "acceptance": [
+        {
+          "id": "account-and-year",
+          "given": {
+            "account": "@nasa",
+            "since": "2025-01-01",
+            "until": "2025-12-31"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "from:nasa since:2025-01-01 until:2026-01-01"
+            },
+            {
+              "kind": "contains",
+              "value": "https://x.com/search?q=from%3Anasa%20since%3A2025-01-01%20until%3A2026-01-01"
+            }
+          ]
+        },
+        {
+          "id": "phrase-minus-word",
+          "given": {
+            "exact-phrase": "drone spotted",
+            "excluded-words": "retraction"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "\"drone spotted\" -retraction"
+            },
+            {
+              "kind": "contains",
+              "value": "%22drone%20spotted%22%20-retraction"
+            },
+            {
+              "kind": "not-contains",
+              "value": "from:nasa"
+            }
+          ]
+        },
+        {
+          "id": "hashtag-with-floors",
+          "given": {
+            "keywords": "#wildfire",
+            "min-faves": "100",
+            "min-retweets": "25"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "#wildfire min_faves:100 min_retweets:25"
+            },
+            {
+              "kind": "contains",
+              "value": "https://x.com/search?q=%23wildfire%20min_faves%3A100%20min_retweets%3A25"
+            }
+          ]
+        },
+        {
+          "id": "media-and-month",
+          "given": {
+            "account": "nasa",
+            "media": "media",
+            "since": "2025-06-01",
+            "until": "2025-06-30"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "from:nasa filter:media since:2025-06-01 until:2025-07-01"
+            },
+            {
+              "kind": "contains",
+              "value": "until%3A2025-07-01"
+            }
+          ]
+        },
+        {
+          "id": "backwards-date",
+          "given": {
+            "account": "nasa",
+            "since": "2025-06-30",
+            "until": "2025-03-01"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "earlier than the start date"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The query is built and percent-encoded in the visitor's browser with no network call; nothing typed leaves the device until the visitor presses 'Open search on X', which goes to x.com in their own sig"
+    },
+    {
+      "id": "batch-builder",
+      "title": "Account and year batch query builder with CSV export",
+      "jtbd": "For a visitor with batch access, build one row per account and year (since YYYY-01-01, until the next 1 January, query, search_url), list skipped rows with a reason, and export the valid rows as a CSV file.",
+      "inputs": [
+        {
+          "id": "accounts",
+          "kind": "text",
+          "label": "Accounts (@handle, one per line or comma-separated)",
+          "placeholder": "@acme, @usgs",
+          "required": true,
+          "multiline": true
+        },
+        {
+          "id": "first-year",
+          "kind": "number",
+          "label": "First year",
+          "placeholder": "2019",
+          "required": true
+        },
+        {
+          "id": "last-year",
+          "kind": "number",
+          "label": "Last year",
+          "placeholder": "2021",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "One row per account and year (account, year, query, search_url), the skipped row",
+        "description": "Each valid row shows account, year, the query 'from:handle since:YYYY-01-01 until:(YYYY+1)-01-01' (the same term order as the single builder) and its search_url https://x.com/search?q= plus encodeURIC"
+      },
+      "acceptance": [
+        {
+          "id": "one-account-three-years",
+          "given": {
+            "accounts": "@acme",
+            "first-year": "2019",
+            "last-year": "2021"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "from:acme since:2019-01-01 until:2020-01-01"
+            },
+            {
+              "kind": "contains",
+              "value": "from:acme since:2021-01-01 until:2022-01-01"
+            },
+            {
+              "kind": "contains",
+              "value": "https://x.com/search?q=from%3Aacme%20since%3A2019-01-01%20until%3A2020-01-01"
+            }
+          ]
+        },
+        {
+          "id": "two-accounts-one-year",
+          "given": {
+            "accounts": "@acme, @usgs",
+            "first-year": "2024",
+            "last-year": "2024"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "from:acme since:2024-01-01 until:2025-01-01"
+            },
+            {
+              "kind": "contains",
+              "value": "from:usgs since:2024-01-01 until:2025-01-01"
+            }
+          ]
+        },
+        {
+          "id": "unreadable-handle-is-skipped",
+          "given": {
+            "accounts": "@acme\nnot a handle",
+            "first-year": "2024",
+            "last-year": "2024"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "from:acme since:2024-01-01 until:2025-01-01"
+            },
+            {
+              "kind": "contains",
+              "value": "Skipped"
+            },
+            {
+              "kind": "contains",
+              "value": "handle cannot be read"
+            }
+          ]
+        },
+        {
+          "id": "year-range-backwards",
+          "given": {
+            "accounts": "@acme",
+            "first-year": "2025",
+            "last-year": "2020"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "earlier than the first year"
+            }
+          ],
+          "expectedState": "error"
+        },
+        {
+          "id": "csv-export-ready",
+          "given": {
+            "accounts": "@acme",
+            "first-year": "2024",
+            "last-year": "2024"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "CSV ready: 1 row"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "Export CSV"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Every row and the CSV are built in the visitor's browser; no account list is uploaded. The plan's batch limits are applied by the account layer, not by sending the list anywhere."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Turn @handle, keywords, exact phrase, excluded words, dates and optional min_faves, min_retweets, media and reply filters into one X search query plus its encoded x.com/search?q= link, writing an inclusive end date as until:<next day>.",
+      "For a visitor with batch access, build one row per account and year (since YYYY-01-01, until the next 1 January, query, search_url), list skipped rows with a reason, and export the valid rows as a CSV file."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": true
+  },
+  "publicSalesAllowed": true,
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "7bcb8372f91af7ee2af9e0c526f96e31461f4a05a5a3af593a8cbfa8aab811f6",
+  "assetPlan": [
+    {
+      "path": "/images/phone-search-session.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "A person holds a phone in one hand while the other hand rests on a laptop keyboard on a desk.",
+      "source": "https://images.pexels.com/photos/7495198/pexels-photo-7495198.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-a-person-holding-a-smartphone-7495198/",
+      "license": "pexels-license",
+      "attribution": "Moe Magners via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "limits-and-login",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "",
+      "shape": "",
+      "caption": "On a phone the advanced search form is missing, so the link is what moves from one screen to the other."
+    },
+    {
+      "path": "/images/entities/subject-from.svg",
+      "subject": "from:nasa",
+      "purpose": "",
+      "alt": "from:nasa",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "subject-from",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/subject-phrase.svg",
+      "subject": "\"climate change\"",
+      "purpose": "",
+      "alt": "\"climate change\"",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "subject-phrase",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/subject-exclude.svg",
+      "subject": "climate -policy",
+      "purpose": "",
+      "alt": "climate -policy",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "subject-exclude",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/subject-faves.svg",
+      "subject": "min_faves:100",
+      "purpose": "",
+      "alt": "min_faves:100",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "subject-faves",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/subject-media.svg",
+      "subject": "filter:media",
+      "purpose": "",
+      "alt": "filter:media",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "subject-media",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/subject-lang.svg",
+      "subject": "lang:en",
+      "purpose": "",
+      "alt": "lang:en",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "subject-lang",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/subject-no-replies.svg",
+      "subject": "-filter:replies",
+      "purpose": "",
+      "alt": "-filter:replies",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "subject-no-replies",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/subject-to.svg",
+      "subject": "to:openai",
+      "purpose": "",
+      "alt": "to:openai",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "subject-to",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/example-nasa-january.svg",
+      "subject": "from:nasa, 2019-01-01 to 2019-01-31",
+      "purpose": "",
+      "alt": "from:nasa, 2019-01-01 to 2019-01-31",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "example-nasa-january",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/example-climate-may.svg",
+      "subject": "\"climate change\", 2023-05-01 to 2023-05-31",
+      "purpose": "",
+      "alt": "\"climate change\", 2023-05-01 to 2023-05-31",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "example-climate-may",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/example-year-roll.svg",
+      "subject": "flight delay, 2024-12-30 to 2025-01-02",
+      "purpose": "",
+      "alt": "flight delay, 2024-12-30 to 2025-01-02",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "example-year-roll",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/example-leap-day.svg",
+      "subject": "29 February only, 2028",
+      "purpose": "",
+      "alt": "29 February only, 2028",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "example-leap-day",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/example-theverge-february.svg",
+      "subject": "@TheVerge, 2023-02-01 to 2023-02-28",
+      "purpose": "",
+      "alt": "@TheVerge, 2023-02-01 to 2023-02-28",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "example-theverge-february",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/old-tweet-finder-example-1.svg",
+      "subject": "Every post from a launch account in 2019",
+      "purpose": "",
+      "alt": "Every post from a launch account in 2019",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "old-tweet-finder-example-1",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/old-tweet-finder-example-2.svg",
+      "subject": "Only image posts from one account, March 2024",
+      "purpose": "",
+      "alt": "Only image posts from one account, March 2024",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "old-tweet-finder-example-2",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/old-tweet-finder-example-3.svg",
+      "subject": "A remembered phrase, minus replies, with a 50-like floor",
+      "purpose": "",
+      "alt": "A remembered phrase, minus replies, with a 50-like floor",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "old-tweet-finder-example-3",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-free.svg",
+      "subject": "Free",
+      "purpose": "",
+      "alt": "Free",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-free",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-pro-monthly.svg",
+      "subject": "Pro",
+      "purpose": "",
+      "alt": "Pro",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-pro-monthly",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-pro-yearly.svg",
+      "subject": "Pro (yearly)",
+      "purpose": "",
+      "alt": "Pro (yearly)",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-pro-yearly",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-studio-monthly.svg",
+      "subject": "Studio",
+      "purpose": "",
+      "alt": "Studio",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-studio-monthly",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-studio-yearly.svg",
+      "subject": "Studio (yearly)",
+      "purpose": "",
+      "alt": "Studio (yearly)",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-studio-yearly",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-pass.svg",
+      "subject": "7-Day Batch Pass",
+      "purpose": "",
+      "alt": "7-Day Batch Pass",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-pass",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/row-a-templates.svg",
+      "subject": "Saved templates",
+      "purpose": "",
+      "alt": "Saved templates",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "row-a-templates",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/row-a-accounts.svg",
+      "subject": "Batch accounts per run",
+      "purpose": "",
+      "alt": "Batch accounts per run",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "row-a-accounts",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/row-a-rows.svg",
+      "subject": "Batch rows per run",
+      "purpose": "",
+      "alt": "Batch rows per run",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "row-a-rows",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--field:#7C0D22;--wine:#3B0710;--background:#F8EDEF;--surface:#FFFFFF;--surface-alt:#FBEDF0;--text:#17131A;--accent:#A8142F;--on-accent:#FFFFFF;--line:#8E1128;--field-line:#6B5560;--ink-soft:#5C4A50;--notready-fill:#C98A96;--notready-ink:#5A1622;--radius:14px;--display:\"Besley\",Georgia,\"Times New Roman\",serif;--body:\"Karla\",\"Helvetica Neue\",Arial,sans-serif;--mono:ui-monospace,\"SFMono-Regular\",Menlo,Consolas,monospace;}\nhtml{color-scheme:light}\nbody{background:var(--background);color:var(--text);font-family:var(--body)}\n.ss-header{background:var(--field);color:#fff}\n.ss-header a{color:#fff;text-decoration:none}\n.ss-header a:hover{text-decoration:underline;text-underline-offset:4px}\n.ss-brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;color:#fff}\n.qnav a{font-weight:500}\n.qnav a[aria-current=\"page\"]{text-decoration:underline;text-underline-offset:6px}\nh1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-0.01em}\n.ss-hero{background:var(--field);color:#fff}\n.ss-hero-intro{color:#FBEDF0;font-family:var(--body)}\n.ss-hero-intro a{color:#fff;text-decoration:underline;text-underline-offset:4px}\n.ss-tool{background:var(--surface);border:2px solid var(--line);border-radius:var(--radius)}\n.ss-tool-more{background:var(--surface-alt);border-radius:10px}\n.ss-tool-more summary{font-family:var(--body);font-weight:700;color:var(--text);cursor:pointer}\n.ss-tool-more summary:hover{color:var(--accent)}\n.ss-tool-more summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\n.ss-field-label{font-family:var(--body);font-weight:700;color:var(--text)}\n.ss-field-control{box-sizing:border-box;background:#fff;border:2px solid var(--field-line);border-radius:9px;color:var(--text);font-family:var(--body);min-height:46px}\n.ss-field-control:hover{border-color:var(--accent)}\n.ss-field-control:focus-visible{outline:3px solid var(--accent);outline-offset:1px;border-color:var(--accent)}\n.ss-field-control:disabled{background:#F3E9EB;border-color:#B79AA2;color:var(--ink-soft)}\n.ss-field-control::placeholder{color:#7A6670}\n.ss-primary{box-sizing:border-box;min-height:50px;background:var(--accent);color:var(--on-accent);border:2px solid var(--accent);border-radius:9px;font-family:var(--body);font-weight:700;font-size:16px;cursor:pointer}\n.ss-primary:hover{background:#8C1027;border-color:#8C1027}\n.ss-primary:active{background:#750D21;border-color:#750D21}\n.ss-primary:focus-visible{outline:3px solid var(--text);outline-offset:2px}\n.ss-primary[aria-disabled=\"true\"]{background:var(--notready-fill);border-color:var(--notready-fill);color:var(--notready-ink)}\n.ss-secondary{box-sizing:border-box;min-height:46px;display:inline-flex;align-items:center;background:#fff;color:var(--text);border:2px solid var(--text);border-radius:9px;font-family:var(--body);font-weight:700;font-size:16px;text-decoration:none;cursor:pointer}\n.ss-secondary:hover{background:var(--surface-alt);border-color:var(--accent);color:var(--accent)}\n.ss-secondary:active{background:#F3DDE1}\n.ss-secondary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}\na{color:var(--accent);text-underline-offset:3px}\na:hover{text-decoration-thickness:2px}\n.ss-band{background:var(--surface-alt);border-radius:12px}\n.qlabel{font-family:var(--body);font-weight:700;color:var(--ink-soft)}\n.qidle,.qblocked{font-family:var(--body);color:var(--ink-soft)}\n.qready,.qblocked{display:none}\n.qstrip{background:var(--surface-alt);border-radius:10px;padding:12px 14px}\n.qterm{font-family:var(--mono)}\n.qop{color:var(--accent);font-weight:700}\n.qval{color:var(--text)}\n.qterm-until{position:relative;padding-bottom:14px}\n.qterm-until::after{content:\"\";position:absolute;left:0;right:0;bottom:5px;height:2px;background:var(--accent);border-radius:1px}\n.qterm-until::before{content:\"\";position:absolute;left:50%;bottom:1px;width:2px;height:8px;background:var(--accent)}\n.qstep{font-family:var(--body);font-size:14px;color:var(--ink-soft)}\n.qurl{font-family:var(--mono);font-size:15px;color:var(--ink-soft);word-break:break-all}\n.qopen{display:none}\n.qfield-err{display:none;font-family:var(--body);font-weight:600;font-size:14px;color:var(--accent)}\n.qst{display:none}\n.qstatus{font-family:var(--body);font-size:15px;color:var(--ink-soft)}\nhtml[data-state=\"ready\"] .qidle{display:none}\nhtml[data-state=\"ready\"] .qready{display:block}\nhtml[data-state=\"ready\"] .qopen{display:inline-flex}\nhtml[data-state=\"ready\"] .qst-ready{display:inline}\nhtml[data-state=\"error\"] .qidle{display:none}\nhtml[data-state=\"error\"] .qblocked{display:block}\nhtml[data-state=\"error\"] .qfield-err{display:block}\nhtml[data-state=\"error\"] .qst-error{display:inline}\nhtml:not([data-state=\"ready\"]):not([data-state=\"error\"]) .qst-idle{display:inline}",
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "query-builder",
+      "batch-builder"
+    ],
+    "authE2E": true,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Besley:wght@400;700&display=swap"
+  ],
+  "ogImage": "/images/phone-search-session.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Search tools",
+      "links": [
+        {
+          "label": "Search Builder",
+          "href": "/"
+        },
+        {
+          "label": "Search by Date",
+          "href": "/twitter-search-by-date/"
+        },
+        {
+          "label": "Old Tweet Finder",
+          "href": "/old-tweet-finder/"
+        }
+      ]
+    },
+    {
+      "title": "Plans and help",
+      "links": [
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "The fine print",
+      "links": [
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Use",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie Policy",
+          "href": "/cookies/"
+        },
+        {
+          "label": "Refund and Cancellation",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Old Post Finder is an independent tool, not affiliated with X Corp. It builds search links in your browser and never reads, stores or ranks posts; the search itself runs on X in your own signed-in session.",
+  "analyticsTags": {
+    "ga4": "G-51YMBSE9Z2",
+    "clarity": "101f9ym5vka",
+    "gtm": "GTM-KF3SXQJK",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "oldpostfinder.com"
+    }
+  }
+}
