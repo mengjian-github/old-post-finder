@@ -17,7 +17,7 @@ a:hover{text-decoration-thickness:2px}
 h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-0.01em;line-height:1.15;text-wrap:balance}
 p{text-wrap:pretty}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.op-container{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+.op-container{width:100%;max-width:1200px;margin:0 auto;padding:0}
 /* inside <main> every block sits flush on the page's one content edge (frame.css sets the feature line) */
 main .op-container,main .ss-wrap,main .ss-hero-inner,main .ss-tool-section,main .op-section-inner,main .lg-wrap,main .op-closing{max-width:none;margin-left:0;margin-right:0;padding-left:0;padding-right:0}
 .ss-skip{position:fixed;left:16px;top:-120px;background:var(--surface);color:var(--text);padding:10px 16px;z-index:60;border-radius:0 0 8px 0}
@@ -25,7 +25,7 @@ main .op-container,main .ss-wrap,main .ss-hero-inner,main .ss-tool-section,main 
 /* header */
 .ss-header{background:var(--field);color:#fff;position:relative;z-index:20}
 .ss-header-inner{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:nowrap}
-.ss-brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:19px;color:#fff;text-decoration:none;min-width:0;line-height:1.15}
+.ss-brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:19px;color:#fff;text-decoration:none;min-width:0;flex:0 1 auto;line-height:1.15}
 .ss-brand span{min-width:0;overflow-wrap:anywhere}
 .ss-brand img{width:32px;height:32px;flex:none}
 .ss-header a{color:#fff;text-decoration:none}
@@ -53,7 +53,7 @@ main .op-container,main .ss-wrap,main .ss-hero-inner,main .ss-tool-section,main 
 .ss-header .cf-mobile-panel a:hover{background:var(--surface-alt);text-decoration:none}
 .cf-mobile-panel .cf-mobile-group{font-size:13px;font-weight:700;color:var(--ink-soft);padding:10px 12px 4px;text-transform:none}
 @media (max-width:860px){
-  .qnav,.ss-header-actions{display:none}
+  .qnav,.ss-header-actions,.ss-header-account{display:none}
   .cf-mobile-menu{display:block}
 }
 /* hero */
@@ -153,6 +153,12 @@ main .op-container,main .ss-wrap,main .ss-hero-inner,main .ss-tool-section,main 
 .ss-footer{background:var(--wine);color:#FBEDF0;margin-top:0;padding:44px 0 28px}
 .ss-footer a{color:#FBEDF0;text-decoration:none}
 .ss-footer a:hover{text-decoration:underline;text-underline-offset:4px}
+.pp-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px}
+.pp-was{color:var(--ink-soft);text-decoration:line-through;font-size:16px;font-weight:600;margin-left:4px}
+.pp-limits{list-style:none;padding:0;margin:12px 0 16px;display:flex;flex-direction:column;gap:7px}
+.pp-limits li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14px;line-height:1.35}
+.pp-lbl{color:var(--ink-soft)}
+.pp-val{font-variant-numeric:tabular-nums;white-space:nowrap}
 .ss-footer-inner{display:grid;grid-template-columns:1.2fr 2fr;gap:32px}
 @media (max-width:720px){.ss-footer-inner{grid-template-columns:1fr}}
 .ss-footer-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -165,6 +171,7 @@ main .op-container,main .ss-wrap,main .ss-hero-inner,main .ss-tool-section,main 
 .ss-footer-brand img{width:28px;height:28px}
 .ss-header a,.ss-footer a,.ss-brand,.ss-footer-brand,.op-btn,.ss-primary,.ss-secondary,.ss-skip,.pp-cta{text-decoration:none}
 @media (max-width:560px){
+  .op-container{padding:0 16px}
   .ss-tool-card{padding:16px}
   .ss-tool-section{margin-top:-36px;padding:0 14px}
   .op-table{font-size:14.5px}

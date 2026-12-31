@@ -1,7 +1,7 @@
 export function ToolStyles() {
   return (
     <style>{`
-.op-container{max-width:1120px;margin:0 auto;padding:0 20px}
+.op-container{width:100%;max-width:1200px;margin:0 auto;padding:0}
 .op-capability{display:flex;flex-direction:column;gap:16px;font-family:var(--body);color:var(--text)}
 .op-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
 .op-field{display:flex;flex-direction:column;gap:6px;min-width:0}
@@ -67,6 +67,7 @@ export function ToolStyles() {
 .pp-cta-alt{background:#fff;color:var(--text);border:2px solid var(--text)}
 .pp-cta-alt:hover{background:var(--surface-alt);border-color:var(--accent);color:var(--accent)}
 @media (max-width:860px){
+  .op-container{padding:0 16px}
   .op-fields{grid-template-columns:minmax(0,1fr)}
   .ss-tool-card{padding:16px}
   .ss-tool-section{padding:0 14px;margin-top:16px}

@@ -55,26 +55,46 @@ export default function PricingPage({ content, config }: { content: PageContent;
     periodKind: "monthly" | "yearly" | "onetime",
     product: string | null,
     cta: string,
-    recommended?: boolean
+    recommended?: boolean,
+    monthlyCells?: string[] | null
   ) {
     if (!cells) return null;
-    const name = cells[0] ?? "";
+    const name = (cells[0] ?? "").replace(/\s*\(yearly\)$/i, "");
     const priceCell = cells[1] ?? "";
     const amount = money(priceCell);
-    let big = priceCell;
+    const cols = table?.columns ?? [];
+    let big = "";
     let per = "";
+    let was = "";
     let sub = "";
     if (periodKind === "yearly" && amount !== null) {
-      const monthly = amount / 12;
-      big = fmt(Math.round(monthly * 100) / 100);
-      per = "/mo";
-      sub = `${fmt(amount)} billed yearly`;
+      const monthly = Math.round((amount / 12) * 100) / 100;
+      big = fmt(monthly);
+      per = t.pricingPerMonth;
+      const mAmt = money((monthlyCells ?? [])[1] ?? amount === null ? "" : priceCell);
+      const regMonthly = money((monthlyCells ?? [])[1] ?? "");
+      const base = regMonthly && regMonthly > 0 ? regMonthly : null;
+      const savePct = base ? Math.round((1 - amount / (base * 12)) * 100) : 0;
+      sub =
+        t.pricingBilledYearly.replace("{amount}", fmt(amount)) +
+        (savePct > 0 ? " · " + t.pricingSave.replace("{percent}", String(savePct)) : "");
     } else if (amount !== null) {
-      big = fmt(amount);
-      per = periodKind === "monthly" ? "/mo" : "";
-      sub = priceCell.replace(/\$\s?[\d.,]+/, "").trim();
+      const intro = priceCell.match(/\(\$([\d.,]+) for your first month/i);
+      if (intro) {
+        big = fmt(Number(intro[1].replace(/,/g, "")));
+        per = t.pricingPerMonth;
+        was = fmt(amount);
+        sub = t.pricingThen.replace("{amount}", fmt(amount)) + " · " + t.pricingNewCustomers;
+      } else {
+        big = fmt(amount);
+        per = periodKind === "monthly" ? t.pricingPerMonth : "";
+        sub = priceCell
+          .replace(/\$\s?[\d.,]+/, "")
+          .replace(/^[\s,;.\-]+/, "")
+          .trim();
+      }
     }
-    const limits = cells.slice(2).filter(Boolean);
+    const limits = cells.slice(2);
     return (
       <article
         key={name + periodKind}
@@ -90,11 +110,15 @@ export default function PricingPage({ content, config }: { content: PageContent;
         <p className="pp-price">
           <span className="pp-amount">{big}</span>
           {per ? <span className="pp-per">{per}</span> : null}
+          {was ? <span className="pp-was">{was}</span> : null}
         </p>
         {sub ? <p className="pp-intro">{sub}</p> : null}
         <ul className="pp-limits">
           {limits.map((l, i) => (
-            <li key={i}>{l}</li>
+            <li key={i}>
+              <span className="pp-lbl">{cols[i + 2] ?? ""}</span>
+              <strong className="pp-val">{l}</strong>
+            </li>
           ))}
         </ul>
         {product ? (
