@@ -34,6 +34,11 @@
           "body": "No advertising pixels and no cross-site profiles. The [cookie policy](/cookies/) sets out the small bits of storage the site uses."
         }
       ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "faq": [
