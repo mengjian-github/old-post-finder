@@ -1,0 +1,16 @@
+{
+  "name": "Old Post Finder",
+  "short_name": "Old Post Finder",
+  "description": "Build a Twitter advanced search query in seconds: @account, exact phrase, exclusions, from/to dates, min faves. Copy it or open x.com/search. Free, no login.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f8edef",
+  "theme_color": "#f8edef",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

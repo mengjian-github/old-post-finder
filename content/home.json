@@ -1,0 +1,319 @@
+{
+  "title": "Twitter Advanced Search Builder – Free, No Login | Old Post Finder",
+  "description": "Build a Twitter advanced search query in seconds: @account, exact phrase, exclusions, from/to dates, min faves. Copy it or open x.com/search. Free, no login.",
+  "h1": "Twitter Advanced Search Builder",
+  "heroText": "Every filter below becomes one X search query and a link you can open right away, so you never have to remember what an operator is called or where the quotes go. The builder runs in your browser, single queries are free and need no login, and nothing you type leaves your device. Paste a handle, a phrase or a date range and the query appears as you type; copy it, or open it on X and the search runs in your own session.",
+  "ctas": [
+    {
+      "label": "Copy the query",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Search tweets by date",
+      "href": "/twitter-search-by-date/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-the-builder-works",
+      "title": "How the builder works",
+      "body": "The query builder turns the filters you set into one search string and one link. Each twitter advanced search operator is written the way X documents it, and nothing you type is sent anywhere until you open that link yourself.",
+      "items": [
+        {
+          "title": "An empty field disappears",
+          "body": "Leave the account blank and no from: term appears; leave the dates blank and since: and until: stay out. A search built from one field never inherits a stray operator from another, so the string you copy is the whole search."
+        },
+        {
+          "title": "The end date counts its own day",
+          "body": "until: means before that date, so an end date of 31 December is written as until:1 January of the following year. Enter 1 January to 31 December 2025 and the query reads since:2025-01-01 until:2026-01-01. The preview repeats the shifted date, so the boundary can be checked before you copy."
+        },
+        {
+          "title": "Spaces, quotes and accents are encoded",
+          "body": "The x.com/search?q= link percent-encodes spaces, ampersands, quotation marks and accented letters. A phrase like \"burn in\" or a handle with an underscore survives a chat window, email or spreadsheet cell intact, where a hand-typed query often arrives broken."
+        },
+        {
+          "title": "Read it, copy it, or open it on X",
+          "body": "The plain query stays visible above the link so you can compare it with what you meant to ask. Copy the string into a document, or open on X and the search runs inside your own session, with your own results."
+        },
+        {
+          "title": "A year is two dates, not a guess",
+          "body": "The year shortcuts fill 1 January as the start and 31 December as the end, the same pair you would type yourself. A leap year ends on 29 February without any rounding to a month, and the until: term moves to the next day as always."
+        },
+        {
+          "title": "A pasted handle is cleaned, never invented",
+          "body": "A handle pasted with an at-sign, or copied out of a profile link, loses everything before the name and only the name goes into from:. A string that can never be an account, such as one holding a space, stops the build instead of being sent to X to fail."
+        },
+        {
+          "title": "Impossible dates stop the build",
+          "body": "An end date earlier than the start date is refused on the spot, and so is an end date in the future, because no post can match it. The message names the field to change, so the fix costs one edit rather than a guess."
+        },
+        {
+          "title": "Replies are left out unless asked for",
+          "body": "X drops replies from a plain search unless filter:replies is present, which is why a busy conversation can look like it lost its answers. Turn the reply filter on when the thread is the point; leave it off for posts the account wrote on its own."
+        },
+        {
+          "title": "Plain words, quoted phrases, no wildcards",
+          "body": "Two words without quotation marks let X match posts containing both anywhere in the text. Quotation marks ask for that exact run of characters. Wildcards, brackets and regular expressions are never emitted here: they sit outside this syntax and usually return fewer posts, not more."
+        },
+        {
+          "title": "Engagement numbers need a unit",
+          "body": "min_faves: and min_retweets: take a whole number and nothing else, so 100 becomes min_faves:100. Both count up from the post's own totals, which means an older post with a steady trickle of likes can overtake a newer one. Leave the field empty and the term vanishes."
+        },
+        {
+          "title": "The link carries only the query",
+          "body": "Nothing else is packed into the address: no tracking parameter, no shortener, no redirect back through this site. The link is what a twitter advanced search typed by hand produces, so paste it into a note, a message or a spreadsheet and the next person lands on X with the same conditions already applied."
+        },
+        {
+          "title": "What the preview is for",
+          "body": "The preview spells out the conditions you chose in words beside the raw string, so a date, a number or a quotation mark can be checked against intent before anything is copied. If a term looks wrong there, change the field that produced it instead of editing the string by hand afterwards."
+        }
+      ]
+    },
+    {
+      "id": "worked-examples",
+      "title": "Worked examples",
+      "body": "Real inputs with the query the builder writes and the link it opens on X. Change one value and the rest of the string follows.",
+      "steps": [
+        {
+          "title": "An account inside one year",
+          "body": "Input: account @nasa, year 2025. Output: from:nasa since:2025-01-01 until:2026-01-01, with the encoded link underneath. The until: date sits one day past the end of the year, which is how 31 December gets included. Clear the year and both date terms leave the string again."
+        },
+        {
+          "title": "An exact phrase minus one word",
+          "body": "Input: exact phrase \"drone spotted\", excluded word retraction. Output: \"drone spotted\" -retraction. The quotation marks travel with the phrase so X matches it whole, and the minus term removes posts where the word is only a passing remark. Both terms land in the order X reads them."
+        },
+        {
+          "title": "Engagement filters on a hashtag",
+          "body": "Input: keyword #wildfire, at least 100 likes and 25 reposts. Output: #wildfire min_faves:100 min_retweets:25. Add a date range and since: and until: join beside those numbers. Leave either number field empty and its engagement term disappears instead of turning into a zero."
+        },
+        {
+          "title": "A media-only look at one account",
+          "body": "Input: @nasa, media only, 1 June to 30 June 2025. Output: from:nasa filter:media since:2025-06-01 until:2025-07-01. The end month rolls into the next, the same rule as any other end date, and the media term lands between the account and the dates."
+        },
+        {
+          "title": "Pulling a thread back together",
+          "body": "Input: keyword lava, account @usgs, replies included. Output: lava from:usgs filter:replies. Replies come back only because that filter asks for them. Drop the account and the same word searches everyone's replies, which is usually too wide to read."
+        },
+        {
+          "title": "Two accounts, one phrase",
+          "body": "Input: exact phrase \"service disruption\", accounts @metroline and @transitwatch, dates 1 March to 31 March 2025. Each account needs its own string: from:metroline \"service disruption\" since:2025-03-01 until:2025-04-01, then the same string with from:transitwatch. Open the two links side by side to compare what each account said in the same month."
+        },
+        {
+          "title": "Checking the output without trusting this page",
+          "body": "Paste the string into X's own search field, the one behind twitter advanced search, and the count should match the one the link opens. When the two numbers differ, a stray quotation mark or a date in the future is the usual cause, because X drops those silently rather than showing an error. Once a count looks right, the same string can be saved as a [template](/pricing/) and run again next month."
+        }
+      ]
+    },
+    {
+      "id": "operators-cheatsheet",
+      "title": "Operators cheat sheet",
+      "body": "The operators this builder emits, each with an example you can run. Typing them by hand gives the same result; the builder exists so the quoting and the day boundary come out right the first time. The [date search page](/twitter-search-by-date/) runs the same rules on one calendar month at a time.",
+      "items": [
+        {
+          "title": "Operators compose as plain terms",
+          "body": "Any number of operators share one string separated by single spaces, and X applies all of them at once. There is no AND to add and no grouping syntax to learn, which is why a string stays readable after someone edits it by hand."
+        },
+        {
+          "title": "Dates take a machine-written order",
+          "body": "Year first, then month and day, joined by hyphens and never by slashes. A range typed day-first or month-first is read as a different day or ignored, which is why the date fields write the same order as X's own form. Full dates only: a bare year is not a date here."
+        },
+        {
+          "title": "A quoted phrase beats loose words",
+          "body": "Word, word asks for posts holding both words anywhere in the text, in any order and at any distance. Wrapping the same two words in quotation marks asks for that exact run of characters. Use plain words for a topic and quotation marks for a title, a slogan or a quoted remark."
+        },
+        {
+          "title": "Hashtags match with or without the hash",
+          "body": "Searching wildfire finds posts with the word and posts with the hashtag, while #wildfire finds only the hashtag form. Keep the hash when the tagged posts are the point and drop it when the plain word matters more. Neither version reaches posts the author has made private."
+        },
+        {
+          "title": "Excluding a word cuts by meaning as well",
+          "body": "Minus signs remove a term wherever it appears, in the post or in a quoted phrase it contains, which can quietly empty a search that also carries a rare phrase. Exclude a word after the main result looks right, then compare the count."
+        },
+        {
+          "title": "Filters stack on the same terms",
+          "body": "A media filter and an engagement minimum can flank a phrase, an account and a date range in one string, and X obeys the whole of it. A twitter advanced search with six conditions stays a plain list of terms. When a count turns up nothing, take terms away in reverse order of when you added them: the last one you added is the one to suspect first."
+        },
+        {
+          "title": "Terms that add nothing",
+          "body": "A word in every post of a thread narrows nothing, and a word shorter than a few letters is often ignored outright. Reach for an operator when a word fails to narrow, not for a synonym: from: settles who spoke, and a date range settles when."
+        }
+      ]
+    },
+    {
+      "id": "limits-and-login",
+      "title": "Limits and login",
+      "body": "The builder uses the syntax behind twitter advanced search and hands the finished string to X; going to X is the last step, not a first one. That split carries two honest limits: what X will show a visitor, and how its search syntax can move under both of us.",
+      "items": [
+        {
+          "title": "Results belong to X, and X may ask you to sign in",
+          "body": "X's own help page describes advanced search as available when logged in, and the results page is X's ([X's help page](https://help.x.com/en/using-x/x-advanced-search)). A builder that writes the same operators without the login is the difference most twitter advanced search visitors are looking for; the sign-in prompt, when it comes, comes from X."
+        },
+        {
+          "title": "The X mobile app has no advanced search screen",
+          "body": "The advanced search form has long lived on the web, while phone users get the app's search bar. Building the query here and opening the link is the shortcut for a phone, because the link carries every filter into the app as a search it can open. It is why twitter advanced search from a phone usually starts with a copied link."
+        },
+        {
+          "title": "Syntax belongs to X",
+          "body": "X has changed its search flow before, and an operator that matches today can be renamed or quietly stop matching. The builder emits documented operators and no private tricks. When a query comes back empty, remove one term at a time and watch which one restores the results."
+        },
+        {
+          "title": "Large date ranges come back in pages",
+          "body": "A five-year span for a busy account holds more posts than one results page shows. X hands them back a page at a time and stops at its own ceiling. When a range looks thin, split it into single years: each year becomes a link you can open on its own."
+        },
+        {
+          "title": "A renamed account keeps its old handle on old posts",
+          "body": "Posts written before a rename still sit under the earlier name, and from: with today's handle will not reach them. Search the previous handle too when an account's history seems to start in the middle; both strings can be built here and opened in turn."
+        },
+        {
+          "title": "What this site leaves out",
+          "body": "No scraping, no stored copies, no reading of posts X has stopped showing, and no watching an account for new posts. Every link opens what X returns right now, which is also why there is no archive here to go out of date."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Questions before you search",
+      "body": "Short answers to the questions the sections above leave open."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this really free, or is there a limit?",
+      "answer": "Single queries are free with no limit and no account. A paid plan exists for batch generation, saved templates and CSV export, but none of it is needed to build, copy or open one search link."
+    },
+    {
+      "question": "Why does it say no login if X makes me sign in?",
+      "answer": "You need no account on this site: the query builds in your browser and nothing is stored. X itself can ask you to sign in before it shows results, which is X's rule, not a gate this builder puts in front of the search."
+    },
+    {
+      "question": "Can I find an old tweet that was deleted?",
+      "answer": "No. The builder only writes searches that run against what X still shows; it fetches no archives and no cached copies. A post removed from X stays unreachable here, and no operator in the list changes that."
+    },
+    {
+      "question": "Which year should I pick for a post I half remember?",
+      "answer": "Pick the year before the event you link it to and one after, then open both links and compare. Widening a range costs one click; guessing a narrow month is what usually comes back empty. The [old tweet finder](/old-tweet-finder/) page walks through that narrowing with its own examples."
+    },
+    {
+      "question": "Do the copied links work on a phone?",
+      "answer": "Yes: the link opens X's search page in the app or the mobile browser. Copy it from here, paste it into the phone's browser, and the same filters arrive in the address bar."
+    },
+    {
+      "question": "What does the year shortcut do?",
+      "answer": "It writes the two dates for you: a start of 1 January and an end of 31 December for the year you choose. Use it when you know the year but not the month, then narrow with a real start and end date once the results tell you where to look."
+    },
+    {
+      "question": "A query returns nothing. What should I check?",
+      "answer": "Check three things in order: the date range is not in the future, the account name has no at-sign in front of from:, and no excluded word also appears inside your phrase. Remove one filter at a time and compare the two counts."
+    },
+    {
+      "question": "Do you store what I type?",
+      "answer": "No. The query is built and encoded in your browser. Nothing reaches this site's server unless you choose to sign in for Pro, and searches are never logged."
+    },
+    {
+      "question": "Still stuck after trying that?",
+      "answer": "Write through the [contact page](/contact/) with the string you built and what you expected it to return. A screenshot of the result count on X helps too; a wrong quotation mark or an impossible date is usually visible in the string itself."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Old Post Finder",
+        "url": "https://oldpostfinder.com/",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web",
+        "description": "Free Twitter advanced search builder that turns account, phrase, exclusion, date, media and engagement filters into one X search query and link.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Old Post Finder",
+          "url": "https://oldpostfinder.com/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this really free, or is there a limit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Single queries are free with no limit and no account. A paid plan exists for batch generation, saved templates and CSV export, but none of it is needed to build, copy or open one search link."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does it say no login if X makes me sign in?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You need no account on Old Post Finder: the query builds in your browser and nothing is stored. X itself can ask you to sign in before it shows results, which is X's rule, not a gate this builder puts in front of the search."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I find an old tweet that was deleted?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The builder only writes searches that run against what X still shows; it fetches no archives and no cached copies. A post removed from X stays unreachable here, and no operator in the list changes that."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which year should I pick for a post I half remember?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pick the year before the event you link it to and one after, then open both links and compare. Widening a range costs one click; guessing a narrow month is what usually comes back empty. The old tweet finder page walks through that narrowing with its own examples."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do the copied links work on a phone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes: the link opens X's search page in the app or the mobile browser. Copy it from here, paste it into the phone's browser, and the same filters arrive in the address bar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the year shortcut do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It writes the two dates for you: a start of 1 January and an end of 31 December for the year you choose. Use it when you know the year but not the month, then narrow with a real start and end date once the results tell you where to look."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A query returns nothing. What should I check?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check three things in order: the date range is not in the future, the account name has no at-sign in front of from:, and no excluded word also appears inside your phrase. Remove one filter at a time and compare the two counts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you store what I type?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The query is built and encoded in your browser. Nothing reaches this site's server unless you choose to sign in for Pro, and searches are never logged."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Still stuck after trying that?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Write through the contact page with the string you built and what you expected it to return. A screenshot of the result count on X helps too; a wrong quotation mark or an impossible date is usually visible in the string itself."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

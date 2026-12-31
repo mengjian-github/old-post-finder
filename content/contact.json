@@ -1,0 +1,78 @@
+{
+  "title": "Contact Old Post Finder",
+  "description": "Write to the owner of Old Post Finder about a search link that looks wrong, a missing feature, a Pro or Studio charge, or a privacy request.",
+  "h1": "Contact Old Post Finder",
+  "heroText": "Old Post Finder is run by its owner, and messages come to the owner's own inbox. Send one through the form on this page.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Messages are answered within a few business days, and the more you include the sooner that is.",
+      "items": [
+        {
+          "title": "A query that looks wrong",
+          "body": "Send the inputs you typed and the query you expected. An advanced search operator, a quoted exact phrase or a date range that came out wrong is usually visible in that pair alone. The [Twitter Advanced Search Builder](/) shows the same query and link before you copy it."
+        },
+        {
+          "title": "A missing feature or a wrong result",
+          "body": "Say what you were trying to do and which step stopped you. A tweet finder run that returns an empty row, or a date filter that skips a day, is a bug we want to hear about."
+        },
+        {
+          "title": "A plan, charge or refund",
+          "body": "Tell us the plan name and the date of the charge from your receipt. Cancelling and refunds are described in the [refund policy](/refund/)."
+        },
+        {
+          "title": "Privacy and deletion",
+          "body": "Ask here if you want what the site holds deleted. See the [privacy policy](/privacy/) for what is stored and how to clear it yourself."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What this site cannot help with",
+      "body": "Old Post Finder builds search queries; it does not hold X accounts or tweet data.",
+      "items": [
+        {
+          "title": "X logins and locked accounts",
+          "body": "We cannot sign you in, unlock your X account or reset an X password — those belong to X support."
+        },
+        {
+          "title": "Search results X returns",
+          "body": "We cannot change what x.com shows for a query, or retrieve a post you cannot see."
+        },
+        {
+          "title": "Content removals on X",
+          "body": "Ask X to remove a post. We can only tell you which words in your query would filter it out."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Old Post Finder",
+            "item": "https://oldpostfinder.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact",
+            "item": "https://oldpostfinder.com/contact/"
+          }
+        ]
+      },
+      {
+        "@type": "ContactPage",
+        "name": "Contact Old Post Finder",
+        "url": "https://oldpostfinder.com/contact/"
+      }
+    ]
+  }
+}

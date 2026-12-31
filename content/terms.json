@@ -1,0 +1,76 @@
+{
+  "title": "Terms of Use | Old Post Finder",
+  "description": "The terms for using Old Post Finder: what the tool does, what it does not promise, and the rules for paid plans in plain language.",
+  "h1": "Old Post Finder terms of use",
+  "heroText": "These terms cover your use of Old Post Finder, including the free builder and the paid plans. By using the site you accept them.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-the-tool-does",
+      "title": "What the tool is",
+      "body": "Old Post Finder turns search terms into a query and a link to x.com. That is the whole product.",
+      "items": [
+        {
+          "title": "No affiliation with X",
+          "body": "Old Post Finder is independent and not affiliated with, endorsed by or sponsored by X Corp. \"Twitter\" and \"X\" are used only to describe what the search runs on."
+        },
+        {
+          "title": "What we do not promise",
+          "body": "We do not promise that a query finds every post, that X returns results in the same order, or that the builder's output matches any future X change."
+        },
+        {
+          "title": "Your responsibility",
+          "body": "You are responsible for what you search for and for how you use any exported list. Follow the law where you live and X's own rules."
+        }
+      ]
+    },
+    {
+      "id": "accounts-and-payments",
+      "title": "Accounts, payments and fair use",
+      "body": "Paid features are delivered by this site; payment is taken by our provider.",
+      "items": [
+        {
+          "title": "Limits and abuse",
+          "body": "Daily query and batch limits are shown on [the pricing page](/pricing/). We may pause an account that misuses the service, with a refund of unused time."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is there a warranty on the queries the builder makes?",
+      "answer": "No warranty. Old Post Finder is provided as it is. We work to keep the query encoding correct, including leap years and quotes, but the result you get on x.com is X's to give."
+    },
+    {
+      "question": "Can I use the CSV export for work at my company?",
+      "answer": "Yes. A row you generate from your own account list is yours to use, including commercial reporting. Do not resell the export as a data feed."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Old Post Finder",
+            "item": "https://oldpostfinder.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Terms of use",
+            "item": "https://oldpostfinder.com/terms/"
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "name": "Old Post Finder terms of use",
+        "url": "https://oldpostfinder.com/terms/"
+      }
+    ]
+  }
+}

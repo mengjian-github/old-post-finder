@@ -1,0 +1,377 @@
+{
+  "title": "Old Post Finder Pricing: Free Builder, Pro, Studio & 7-Day Pass",
+  "description": "Every plan turns your handle, keyword, date range and filters into one working search link. Free single searches, Pro and Studio for saved templates and batch runs.",
+  "h1": "Old Post Finder pricing: free builder, Pro, Studio and 7-Day Pass",
+  "heroText": "Searching and building queries on Old Post Finder is free, and so is every single query. The paid plans pay for building at scale: saved setups you keep, and one batch run that turns an account list and a year range into a row per account and year, ready to export as CSV.",
+  "ctas": [
+    {
+      "label": "Open the free builder",
+      "href": "/",
+      "primary": false
+    },
+    {
+      "label": "Get Pro",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Pro, billed yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro_yearly",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Studio",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Studio, billed yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio_yearly",
+      "provider": "stripe"
+    },
+    {
+      "label": "Buy the 7-Day Batch Pass",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pass_7day",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Every single query costs nothing, on any plan. The plans differ in how many saved templates you keep and how large one batch run can be.",
+      "items": [
+        {
+          "title": "7-Day Batch Pass — $7 once",
+          "body": "One week of batch access for a single job, no subscription and no renewal. Planning a one-off sweep? Start from the [Twitter Search by Date](/twitter-search-by-date/) builder and keep the query you settle on."
+        }
+      ],
+      "table": {
+        "caption": "Every plan, its billed price and its limits",
+        "columns": [
+          "Plan",
+          "Billed price",
+          "Single queries a day",
+          "Saved templates",
+          "Batch accounts per run",
+          "Batch rows per run"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free",
+              "$0",
+              "No stated cap",
+              "0",
+              "0",
+              "0"
+            ],
+            "status": "working",
+            "recordKey": "plan-free",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://oldpostfinder.com/pricing/"
+          },
+          {
+            "cells": [
+              "Pro",
+              "$12 a month ($6 for your first month, new customers only)",
+              "2,000",
+              "25",
+              "25",
+              "500"
+            ],
+            "status": "working",
+            "recordKey": "plan-pro-monthly",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://oldpostfinder.com/pricing/"
+          },
+          {
+            "cells": [
+              "Pro (yearly)",
+              "$120 a year",
+              "2,000",
+              "25",
+              "25",
+              "500"
+            ],
+            "status": "working",
+            "recordKey": "plan-pro-yearly",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://oldpostfinder.com/pricing/"
+          },
+          {
+            "cells": [
+              "Studio",
+              "$29 a month",
+              "5,000",
+              "100",
+              "100",
+              "2,000"
+            ],
+            "status": "working",
+            "recordKey": "plan-studio-monthly",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://oldpostfinder.com/pricing/"
+          },
+          {
+            "cells": [
+              "Studio (yearly)",
+              "$290 a year",
+              "5,000",
+              "100",
+              "100",
+              "2,000"
+            ],
+            "status": "working",
+            "recordKey": "plan-studio-yearly",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://oldpostfinder.com/pricing/"
+          },
+          {
+            "cells": [
+              "7-Day Batch Pass",
+              "$7 once, 7 days, no renewal",
+              "200",
+              "0",
+              "25",
+              "500"
+            ],
+            "status": "working",
+            "recordKey": "plan-pass",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://oldpostfinder.com/pricing/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "A single query is the same on every plan: the same operators, an exact phrase, a date range. The table states only what differs. Still deciding whether a plan is worth it — read the [Old Tweet Finder](/old-tweet-finder/) examples and try one on the free builder.",
+      "table": {
+        "caption": "Limits by plan",
+        "columns": [
+          "Limit",
+          "Free",
+          "Pro",
+          "Studio",
+          "7-Day Batch Pass"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Saved templates",
+              "0",
+              "25",
+              "100",
+              "0"
+            ],
+            "status": "working",
+            "recordKey": "row-a-templates",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://oldpostfinder.com/pricing/"
+          },
+          {
+            "cells": [
+              "Batch accounts per run",
+              "0",
+              "25",
+              "100",
+              "25"
+            ],
+            "status": "working",
+            "recordKey": "row-a-accounts",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://oldpostfinder.com/pricing/"
+          },
+          {
+            "cells": [
+              "Batch rows per run",
+              "0",
+              "500",
+              "2,000",
+              "500"
+            ],
+            "status": "working",
+            "recordKey": "row-a-rows",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://oldpostfinder.com/pricing/"
+          }
+        ]
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does a paid plan change the search link the builder makes?",
+      "answer": "No. Every plan writes the same query and the same x.com search link, with the inclusive end date written as until:<next day>. The plans change how many saved templates you keep and how large one batch run can be — not the search syntax."
+    },
+    {
+      "question": "Does Pro renew automatically, and can I cancel?",
+      "answer": "Pro and Studio renew each month or year at the listed price until you cancel. Cancelling stops the next renewal; your saved templates and batch access stay usable to the end of the paid period. The 7-Day Batch Pass never renews."
+    },
+    {
+      "question": "How do refunds work?",
+      "answer": "Rolling charges are refunded according to the refund policy page. If a charge looks wrong, write through the contact form and include the date of the charge and the plan name."
+    },
+    {
+      "question": "What is the difference between the free builder and a tweet finder run?",
+      "answer": "Nothing in the output. A tweet finder query with dates and keywords comes out the same on Free as on Pro; the plans add saved templates and batch runs, not different search syntax."
+    },
+    {
+      "question": "Can I switch between monthly and yearly?",
+      "answer": "Yes. Yearly billing is the same plan at a lower total; a switch takes effect at your next renewal."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Old Post Finder",
+            "item": "https://oldpostfinder.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://oldpostfinder.com/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does a paid plan change the search link the builder makes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Every plan writes the same query and the same x.com search link, with the inclusive end date written as until:<next day>. The plans change how many saved templates you keep and how large one batch run can be — not the search syntax."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Pro renew automatically, and can I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pro and Studio renew each month or year at the listed price until you cancel. Cancelling stops the next renewal; your saved templates and batch access stay usable to the end of the paid period. The 7-Day Batch Pass never renews."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do refunds work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Rolling charges are refunded according to the refund policy page. If a charge looks wrong, write through the contact form and include the date of the charge and the plan name."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between the free builder and a tweet finder run?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nothing in the output. A tweet finder query with dates and keywords comes out the same on Free as on Pro; the plans add saved templates and batch runs, not different search syntax."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I switch between monthly and yearly?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Yearly billing is the same plan at a lower total; a switch takes effect at your next renewal."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Old Post Finder",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web browser",
+        "url": "https://oldpostfinder.com/",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "12",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "12",
+              "priceCurrency": "USD",
+              "billingDuration": "P1M"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro (yearly)",
+            "price": "120",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "120",
+              "priceCurrency": "USD",
+              "billingDuration": "P1Y"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio",
+            "price": "29",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "29",
+              "priceCurrency": "USD",
+              "billingDuration": "P1M"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio (yearly)",
+            "price": "290",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "290",
+              "priceCurrency": "USD",
+              "billingDuration": "P1Y"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "7-Day Batch Pass",
+            "price": "7",
+            "priceCurrency": "USD"
+          }
+        ]
+      }
+    ]
+  }
+}
