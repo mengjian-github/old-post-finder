@@ -930,7 +930,11 @@ async function handleCheckout(request, env) {
   }
   if (user?.email) params.customer_email = user.email;
   const couponKey = (mode === "test" ? "TEST_" : "") + "STRIPE_COUPON_PRO_INTRO";
-  if (tier === "pro" && env[couponKey]) params["discounts[0][coupon]"] = env[couponKey];
+  if (tier === "pro" && env[couponKey]) {
+    const intro = String(env[couponKey]);
+    if (intro.startsWith("promo_")) params["discounts[0][promotion_code]"] = intro;
+    else params["discounts[0][coupon]"] = intro;
+  }
 
   let result;
   try {

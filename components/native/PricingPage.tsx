@@ -23,15 +23,18 @@ function fmt(n: number): string {
 export default function PricingPage({ content, config }: { content: PageContent; config: SiteConfig }) {
   const t = uiStringsFor(config.language ?? "en");
   const [period, setPeriod] = useState<"monthly" | "yearly">("monthly");
-  // Checkout is shown only once the Worker reports its payment keys bound.
-  const [checkoutReady, setCheckoutReady] = useState(false);
+  // The checkout control is exported in markup; when the Worker reports keys
+  // unbound after hydration it is replaced by a disabled state.
+  const [checkoutReady, setCheckoutReady] = useState<boolean | null>(null);
 
   useEffect(() => {
     let alive = true;
     fetch("/api/pay/status", { headers: { accept: "application/json" } })
       .then((res) => (res.ok ? res.json() : null))
       .then((body) => {
-        if (alive && body && body.keysBound === true && body.ready !== false) setCheckoutReady(true);
+        if (!alive) return;
+        if (body && body.keysBound === true && body.ready !== false) setCheckoutReady(true);
+        else setCheckoutReady(false);
       })
       .catch(() => {});
     return () => {
@@ -122,24 +125,24 @@ export default function PricingPage({ content, config }: { content: PageContent;
           ))}
         </ul>
         {product ? (
-          checkoutReady ? (
-            <a
-              className={"ss-primary pp-cta" + (recommended ? "" : " pp-cta-alt")}
-              href={`/api/pay/checkout?plan=${product}&offer=${product}`}
-              rel="nofollow"
-              data-shipsite-checkout
-              data-product={product}
-              data-shipsite-cta
-              data-shipsite-moment="page"
-              data-shipsite-offer={product}
-            >
-              {cta}
-            </a>
-          ) : (
-            <span className={"ss-primary pp-cta pp-cta-off" + (recommended ? "" : " pp-cta-alt")} aria-disabled="true">
-              {cta}
-            </span>
-          )
+          <a
+            className={
+              "ss-primary pp-cta" +
+              (recommended ? "" : " pp-cta-alt") +
+              (checkoutReady === false ? " pp-cta-off" : "")
+            }
+            href={`/api/pay/checkout?plan=${product}`}
+            rel="nofollow"
+            data-shipsite-checkout
+            data-product={product}
+            data-shipsite-cta
+            data-shipsite-moment="page"
+            data-shipsite-offer={product}
+            aria-disabled={checkoutReady === false ? "true" : undefined}
+            onClick={checkoutReady === false ? (e) => e.preventDefault() : undefined}
+          >
+            {cta}
+          </a>
         ) : (
           <a className="ss-secondary pp-cta" href="/#tool">
             {cta}
@@ -184,7 +187,7 @@ export default function PricingPage({ content, config }: { content: PageContent;
           </button>
         </div>
 
-        {!checkoutReady ? <p className="pp-note">{t.checkoutPending}</p> : null}
+        {checkoutReady === false ? <p className="pp-note">{t.checkoutPending}</p> : null}
 
         <div className="pp-grid" data-period="monthly" data-plan-set="monthly" hidden={period !== "monthly"}>
           {card(free, "monthly", null, t.pricingFreeCta)}
