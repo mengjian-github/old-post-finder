@@ -263,12 +263,44 @@
       "copyContractRef": "copy:fcb904b9bf3fef39778e098fd5ab53b80e0f8e1c8d9dd8ae1d787a839fcac539",
       "verdict": "not_applicable",
       "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/searchers-want-the-full-list/",
+      "contentKey": "searchers-want-the-full-list",
+      "title": "X Search Operators: Full List + Query Builder | Old Post Finder",
+      "description": "Every X search operator with what it filters, an example query, a link that rebuilds it in the builder, and a live result to check it against. Free, no login.",
+      "index": true,
+      "canonical": "/searchers-want-the-full-list/",
+      "navLabel": "Search Operators",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/searchers-want-the-full-list/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b39dc604d61ef0fdaedef14e3e2817e06ddd6e37412bd3ad333191856d366876",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:f388a2b331cdddb84c540f4533427707633e3f1d0def97349567ad16d1775119",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
     }
   ],
   "nav": [
     {
       "label": "Search Builder",
       "href": "/"
+    },
+    {
+      "label": "Search Operators",
+      "href": "/searchers-want-the-full-list/"
     },
     {
       "label": "Pricing",

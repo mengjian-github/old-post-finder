@@ -140,6 +140,78 @@ export function buildQuery(input: QueryInput): QueryResult {
   return { ok: true, query, searchUrl: searchUrlFor(query) };
 }
 
+/**
+ * Reads a written query back into the builder's fields, so a link that carries
+ * a query rebuilds it in the tool. Operators the builder does not have a field
+ * for stay in keywords untouched and come back out verbatim.
+ */
+export function parseQuery(raw: string): QueryInput {
+  const input: QueryInput = {};
+  const words: string[] = [];
+  const excluded: string[] = [];
+  const re = /"([^"]*)"|(\S+)/g;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(String(raw ?? ""))) !== null) {
+    if (m[1] !== undefined) {
+      const phrase = m[1].trim();
+      if (phrase) {
+        if (input.exactPhrase) words.push(`"${phrase}"`);
+        else input.exactPhrase = phrase;
+      }
+      continue;
+    }
+    const tok = m[2];
+    const lower = tok.toLowerCase();
+    if (lower.startsWith("from:")) {
+      const handle = normalizeHandle(tok.slice(5));
+      if (handle) {
+        input.account = handle;
+        continue;
+      }
+    } else if (lower.startsWith("since:")) {
+      const value = tok.slice(6).trim();
+      if (parseIsoDate(value)) {
+        input.since = value;
+        continue;
+      }
+    } else if (lower.startsWith("until:")) {
+      const parsed = parseIsoDate(tok.slice(6).trim());
+      if (parsed) {
+        input.until = addDaysIso(parsed, -1);
+        continue;
+      }
+    } else if (lower.startsWith("min_faves:")) {
+      const value = tok.slice(10).trim();
+      if (/^\d+$/.test(value) && Number(value) > 0) {
+        input.minFaves = value;
+        continue;
+      }
+    } else if (lower.startsWith("min_retweets:")) {
+      const value = tok.slice(13).trim();
+      if (/^\d+$/.test(value) && Number(value) > 0) {
+        input.minRetweets = value;
+        continue;
+      }
+    } else if (lower === "filter:replies") {
+      input.replies = "only";
+      continue;
+    } else if (lower === "-filter:replies") {
+      input.replies = "exclude";
+      continue;
+    } else if (lower === "filter:media") {
+      input.media = "media";
+      continue;
+    } else if (lower.startsWith("-") && tok.length > 1) {
+      excluded.push(tok.slice(1));
+      continue;
+    }
+    words.push(tok);
+  }
+  if (words.length) input.keywords = words.join(" ");
+  if (excluded.length) input.excludedWords = excluded.join(" ");
+  return input;
+}
+
 export type BatchRow = { account: string; year: number; query: string; searchUrl: string };
 export type SkippedRow = { raw: string; reason: string };
 

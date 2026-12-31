@@ -1,0 +1,459 @@
+{
+  "title": "X Search Operators – Full List & Verify Queries | Old Post Finder",
+  "description": "Every X search operator: what it filters, an example query, and a link that rebuilds it in the builder or runs it on X so you can check the real result.",
+  "h1": "X Search Operators: The Full List",
+  "heroText": "Every operator X search understands, what each one filters, one example query for it, and two links: Rebuild loads that query into the builder on this page, Run on X opens the finished search so you can check the result yourself.",
+  "ctas": [
+    {
+      "label": "Open the query builder",
+      "href": "#tool",
+      "primary": true
+    },
+    {
+      "label": "See the full operator table",
+      "href": "#operator-list"
+    }
+  ],
+  "sections": [
+    {
+      "id": "operator-list",
+      "title": "One line per operator: what it filters and an example",
+      "body": "Every twitter advanced search operator in one table. Terms joined by spaces are read together (AND), so `wildfire min_faves:500 filter:media` asks for posts that match all three. The Rebuild link opens this page's builder with the query already loaded, and Run on X runs the exact same string on x.com.",
+      "table": {
+        "caption": "X search operators, with a query and a verification link for each",
+        "columns": [
+          "Operator",
+          "What it filters",
+          "Example query",
+          "Try it"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "`from:`",
+              "Posts written by one account. No @ and no space after the colon.",
+              "`from:nasa launch`",
+              "[Rebuild](/searchers-want-the-full-list/?q=from%3Anasa%20launch&run=1#tool) · [Run on X](https://x.com/search?q=from%3Anasa%20launch&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`to:`",
+              "Replies addressed to one account.",
+              "`to:nasa launch`",
+              "[Rebuild](/searchers-want-the-full-list/?q=to%3Anasa%20launch&run=1#tool) · [Run on X](https://x.com/search?q=to%3Anasa%20launch&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`@`",
+              "Any post that mentions the handle, wherever it appears (text, reply, quote).",
+              "`@nasa launch`",
+              "[Rebuild](/searchers-want-the-full-list/?q=%40nasa%20launch&run=1#tool) · [Run on X](https://x.com/search?q=%40nasa%20launch&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`since:`",
+              "First day included, written YYYY-MM-DD and read in UTC.",
+              "`wildfire since:2025-06-01`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20since%3A2025-06-01&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20since%3A2025-06-01&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`until:`",
+              "The day the window stops, not included: to include 30 June write 2025-07-01.",
+              "`wildfire since:2025-06-01 until:2025-07-01`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20since%3A2025-06-01%20until%3A2025-07-01&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20since%3A2025-06-01%20until%3A2025-07-01&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`min_faves:`",
+              "A like floor on the post. Whole number only, no k, no comma.",
+              "`wildfire min_faves:500`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20min_faves%3A500&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20min_faves%3A500&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`min_retweets:`",
+              "A repost floor on the post. Whole number only.",
+              "`wildfire min_retweets:100`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20min_retweets%3A100&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20min_retweets%3A100&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`min_replies:`",
+              "A reply-count floor on the post.",
+              "`wildfire min_replies:25`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20min_replies%3A25&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20min_replies%3A25&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`filter:links:`",
+              "Posts that contain a URL in the body.",
+              "`wildfire filter:links`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20filter%3Alinks&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20filter%3Alinks&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`filter:media:`",
+              "Posts with any image or video attached.",
+              "`wildfire filter:media`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20filter%3Amedia&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20filter%3Amedia&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`filter:images:`",
+              "Posts with at least one photo.",
+              "`wildfire filter:images`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20filter%3Aimages&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20filter%3Aimages&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`filter:videos:`",
+              "Posts with any kind of video.",
+              "`wildfire filter:videos`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20filter%3Avideos&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20filter%3Avideos&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`filter:native_video:`",
+              "Posts with video uploaded to X itself, not a link to another player.",
+              "`wildfire filter:native_video`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20filter%3Anative_video&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20filter%3Anative_video&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`filter:replies:`",
+              "Only posts that are replies.",
+              "`from:nasa filter:replies`",
+              "[Rebuild](/searchers-want-the-full-list/?q=from%3Anasa%20filter%3Areplies&run=1#tool) · [Run on X](https://x.com/search?q=from%3Anasa%20filter%3Areplies&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`-filter:replies:`",
+              "Drops replies, leaving original posts and quotes.",
+              "`from:nasa -filter:replies`",
+              "[Rebuild](/searchers-want-the-full-list/?q=from%3Anasa%20-filter%3Areplies&run=1#tool) · [Run on X](https://x.com/search?q=from%3Anasa%20-filter%3Areplies&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`filter:verified:`",
+              "Posts written by accounts with a verified badge.",
+              "`wildfire filter:verified`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20filter%3Averified&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20filter%3Averified&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`\"phrase\"`",
+              "The exact words in that order, punctuation dropped from the match.",
+              "`\"drone spotted\" wildfire`",
+              "[Rebuild](/searchers-want-the-full-list/?q=%22drone%20spotted%22%20wildfire&run=1#tool) · [Run on X](https://x.com/search?q=%22drone%20spotted%22%20wildfire&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`OR`",
+              "Either word or phrase matches the next one. Must be capitals.",
+              "`wildfire OR smoke california`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20OR%20smoke%20california&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20OR%20smoke%20california&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`-`",
+              "Excludes the word, phrase or operator directly after it.",
+              "`wildfire -retraction`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20-retraction&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20-retraction&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`#`",
+              "A hashtag, matched as written.",
+              "`#wildfire smoke`",
+              "[Rebuild](/searchers-want-the-full-list/?q=%23wildfire%20smoke&run=1#tool) · [Run on X](https://x.com/search?q=%23wildfire%20smoke&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`url:`",
+              "Posts whose link domain contains that string.",
+              "`wildfire url:noaa.gov`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20url%3Anoaa.gov&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20url%3Anoaa.gov&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`lang:`",
+              "Posts X detects in that language, two-letter code.",
+              "`wildfire lang:en`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20lang%3Aen&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20lang%3Aen&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`near:`",
+              "Posts geotagged near a place name.",
+              "`wildfire near:Los Angeles`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20near%3ALos%20Angeles&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20near%3ALos%20Angeles&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`within:`",
+              "The radius around near:, in mi or km.",
+              "`wildfire near:Los Angeles within:50mi`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20near%3ALos%20Angeles%20within%3A50mi&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20near%3ALos%20Angeles%20within%3A50mi&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`geocode:`",
+              "Latitude, longitude and radius in one term.",
+              "`wildfire geocode:34.05,-118.24,50km`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20geocode%3A34.05%2C-118.24%2C50km&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20geocode%3A34.05%2C-118.24%2C50km&f=live)"
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-31"
+      }
+    },
+    {
+      "id": "account-operators",
+      "title": "Accounts: from:, to: and @",
+      "body": "Three different questions about an account, and each has its own operator. `from:` asks who wrote the post, `to:` asks who it was addressed to, and a bare `@handle` asks whether the handle appears at all. Writing `from:@nasa` fails because the colon value must be the bare handle.",
+      "items": [
+        {
+          "title": "from: — the author",
+          "body": "`from:nasa` returns original posts, replies and quotes written by @nasa. Combine it with a date window to read one account's month: `from:nasa since:2025-06-01 until:2025-07-01`."
+        },
+        {
+          "title": "to: — the recipient",
+          "body": "`to:nasa` returns replies addressed to @nasa, including replies from accounts you do not follow. It is the quickest way to see what people send to a brand or a support account."
+        },
+        {
+          "title": "@ — the mention",
+          "body": "A plain `@nasa` matches posts that mention the handle anywhere, so it catches replies, quotes and text mentions alike. It is broad: people who write the handle without replying to it land here too."
+        }
+      ]
+    },
+    {
+      "id": "date-operators",
+      "title": "Dates: since: and until: in UTC, end date written as the next day",
+      "body": "X reads both dates as whole UTC days. `since:` includes its day and `until:` excludes its day, so a window ending on 30 June is written `until:2025-07-01`. There is no space after the colon, the only accepted shape is YYYY-MM-DD, and a date pair on its own returns an error: it needs a word or an account beside it. A post written at 23:30 in Los Angeles belongs to the following UTC day, which is why a late-evening post can sit just outside the window you typed.",
+      "steps": [
+        {
+          "title": "Pick the first day",
+          "body": "Write `since:2025-06-01` for a window that starts on 1 June 2025."
+        },
+        {
+          "title": "Add one day to your last day",
+          "body": "For a window through 30 June 2025, write `until:2025-07-01`, not `until:2025-06-30`."
+        },
+        {
+          "title": "Give the dates something to filter",
+          "body": "Attach a keyword or an account: `wildfire since:2025-06-01 until:2025-07-01`."
+        },
+        {
+          "title": "Check the edge posts",
+          "body": "Open the first and last result and compare their timestamps in UTC with the dates you wrote."
+        }
+      ],
+      "table": {
+        "caption": "Date windows written correctly, with the query to run",
+        "columns": [
+          "Window you want",
+          "Query to run",
+          "Try it"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "June 2025, all of it",
+              "`wildfire since:2025-06-01 until:2025-07-01`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20since%3A2025-06-01%20until%3A2025-07-01&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20since%3A2025-06-01%20until%3A2025-07-01&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "A single day, 14 June 2025",
+              "`wildfire since:2025-06-14 until:2025-06-15`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20since%3A2025-06-14%20until%3A2025-06-15&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20since%3A2025-06-14%20until%3A2025-06-15&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "Everything since 1 January 2026",
+              "`wildfire since:2026-01-01`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20since%3A2026-01-01&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20since%3A2026-01-01&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "Everything before 2025",
+              "`wildfire until:2025-01-01`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20until%3A2025-01-01&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20until%3A2025-01-01&f=live)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "engagement-operators",
+      "title": "Engagement: min_faves and min_retweets need a number with a unit",
+      "body": "`min_faves:` and `min_retweets:` take a whole number right after the colon and nothing else. `min_faves:500` works; `min_faves:1k`, `min_faves: 500` and `min_faves:1,000` do not, because the value has to be plain digits. The number is a floor, not a score: every result shows at least that many likes or reposts, and anything below it is dropped before the search runs.",
+      "items": [
+        {
+          "title": "min_faves: — a likes floor",
+          "body": "`wildfire min_faves:500` keeps posts with 500 or more likes. Start at 50 to see whether the topic has an audience, then raise it to 500 or 1000 to find the posts people kept."
+        },
+        {
+          "title": "min_retweets: — a repost floor",
+          "body": "`wildfire min_retweets:100` keeps posts reposted 100 times or more. Reposts travel further than likes, so this floor tends to surface announcements and threads."
+        },
+        {
+          "title": "min_replies: — a conversation floor",
+          "body": "`wildfire min_replies:25` keeps posts that drew at least 25 replies. Useful for finding the arguments and questions under a topic rather than its headlines."
+        }
+      ]
+    },
+    {
+      "id": "media-replies-operators",
+      "title": "Media and replies: filter:links, filter:media, filter:replies",
+      "body": "The `filter:` family narrows by what is attached to a post. `filter:links` keeps posts with a URL, and media posts count because an image carries a link. `filter:media` keeps posts with an image or video, `filter:replies` keeps only replies, and a minus sign in front of any of them reverses it: `-filter:replies` drops replies from the result.",
+      "items": [
+        {
+          "title": "filter:links — posts carrying a URL",
+          "body": "`wildfire filter:links` keeps only posts that link out. Images and videos count too, because X attaches a t.co link to every upload, so treat a link result as “something to click”, not “an article”. [Rebuild](/searchers-want-the-full-list/?q=wildfire%20filter%3Alinks&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20filter%3Alinks)"
+        },
+        {
+          "title": "filter:media — photos and video",
+          "body": "`wildfire filter:media` keeps posts with an image or a video. Narrow it further with `filter:images`, `filter:videos` or `filter:native_video` when the format matters. [Rebuild](/searchers-want-the-full-list/?q=wildfire%20filter%3Amedia&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20filter%3Amedia)"
+        },
+        {
+          "title": "filter:replies — only replies",
+          "body": "`from:nasa filter:replies` keeps the replies @nasa wrote to other people and drops its original posts. Add a minus sign, `-filter:replies`, to do the opposite and keep only conversation starters. [Rebuild](/searchers-want-the-full-list/?q=from%3Anasa%20filter%3Areplies&run=1#tool) · [Run on X](https://x.com/search?q=from%3Anasa%20filter%3Areplies)"
+        }
+      ]
+    },
+    {
+      "id": "combine-and-verify",
+      "title": "Combining operators and checking the result",
+      "body": "Operators stack in one line, separated by single spaces, and order does not matter: `from:nasa since:2025-06-01 until:2025-07-01 min_faves:500` asks the same question in any order. `OR` in capitals joins two alternatives, a minus sign excludes, and quotation marks keep a phrase together. Advanced twitter search commands read left to right with no brackets, so a minus sign applies to the single term that follows it.",
+      "steps": [
+        {
+          "title": "Start from the table",
+          "body": "Press Rebuild on any row above. The query loads into the builder at the top of this page as editable fields, so you can change the word, the date or the floor before running it."
+        },
+        {
+          "title": "Run the query as written",
+          "body": "Press Run on X on the same row, or press the builder's own open button. The search opens on x.com with the exact string from the table, so the only variable left is X itself."
+        },
+        {
+          "title": "Check one result against the operator",
+          "body": "Open the first post and confirm it satisfies the filter you wrote: the author for from:, the timestamp in UTC for since:/until:, the like count for min_faves:, the attachment for filter:media."
+        },
+        {
+          "title": "Widen if the result is empty",
+          "body": "Drop the newest operator one at a time, then widen the dates a month at a time. Whichever change brings posts back is the filter that was too tight."
+        }
+      ]
+    },
+    {
+      "id": "fix-empty-searches",
+      "title": "Why a query returns nothing, and the fix",
+      "body": "An empty result is nearly always one of four things: a space after a colon, a keyword the topic never used, a date window that excludes the day you meant, or a floor set above the real engagement. Each of those has a check in the table below.",
+      "table": {
+        "caption": "Empty result, cause and the corrected query",
+        "columns": [
+          "What you wrote",
+          "What X does with it",
+          "Corrected query",
+          "Try it"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "`since: 2025-06-01`",
+              "Reads the space as a new word and drops the date",
+              "`wildfire since:2025-06-01`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20since%3A2025-06-01&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20since%3A2025-06-01&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`until:2025-06-30`",
+              "Stops before 30 June, so the last day is missing",
+              "`wildfire until:2025-07-01`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20until%3A2025-07-01&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20until%3A2025-07-01&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`min_faves:1k`",
+              "Not a number, so the floor is ignored",
+              "`wildfire min_faves:1000`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20min_faves%3A1000&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20min_faves%3A1000&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "`from:@nasa`",
+              "The @ is not part of the handle value",
+              "`from:nasa`",
+              "[Rebuild](/searchers-want-the-full-list/?q=from%3Anasa&run=1#tool) · [Run on X](https://x.com/search?q=from%3Anasa&f=live)"
+            ]
+          },
+          {
+            "cells": [
+              "Bare dates",
+              "A date pair alone is refused",
+              "`wildfire since:2025-06-01 until:2025-07-01`",
+              "[Rebuild](/searchers-want-the-full-list/?q=wildfire%20since%3A2025-06-01%20until%3A2025-07-01&run=1#tool) · [Run on X](https://x.com/search?q=wildfire%20since%3A2025-06-01%20until%3A2025-07-01&f=live)"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this the full list of Twitter advanced search operators?",
+      "answer": "It is the list X search reads from its own advanced search form and help pages, plus the combining syntax that goes with them. A few internal filters exist that X does not document, and they can change without notice, so this page keeps the documented set and gives each one a query you can run to confirm it still works."
+    },
+    {
+      "question": "Why does until: have to be the next day?",
+      "answer": "X treats until: as an exclusive boundary: the day named is not included. To include 30 June, write until:2025-07-01. The builder on this page does that arithmetic for you when you pick your last day."
+    },
+    {
+      "question": "Does from: take an @ sign?",
+      "answer": "No. Write from:nasa. The @ is only used on its own when you want posts that mention the handle anywhere, and even then the colon values (from:, to:) never carry it."
+    },
+    {
+      "question": "Do min_faves and min_retweets accept abbreviations?",
+      "answer": "No. The value must be digits, so write min_faves:1000 rather than min_faves:1k, and leave out commas and spaces."
+    },
+    {
+      "question": "What does the Rebuild link do?",
+      "answer": "It opens this page's query builder with that row's query parsed back into the fields: the account, the keyword, the dates and the engagement floor. You can edit any field, then copy the query or open it on X. It is a normal link, so you can share it."
+    },
+    {
+      "question": "Is the operator list free to use?",
+      "answer": "Yes. The table, the verification queries and the builder work without an account and nothing you type leaves your browser until you press a link that opens X."
+    }
+  ]
+}

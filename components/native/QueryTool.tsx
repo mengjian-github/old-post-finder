@@ -1,7 +1,7 @@
 "use client";
 
-import { useRef, useState } from "react";
-import { buildQuery, normalizeHandle, type QueryInput } from "@/lib/tools";
+import { useEffect, useRef, useState } from "react";
+import { buildQuery, normalizeHandle, parseQuery, type QueryInput } from "@/lib/tools";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
 
 export type QueryVariant = "home" | "date" | "finder";
@@ -87,6 +87,7 @@ export function QueryTool({
   const [copied, setCopied] = useState(false);
   const [copyError, setCopyError] = useState(false);
   const timer = useRef<number | null>(null);
+  const prefilled = useRef(false);
 
   function setField(key: FieldKey, value: string) {
     setValues((prev) => ({ ...prev, [key]: value }));
@@ -97,39 +98,66 @@ export function QueryTool({
     }
   }
 
+  function finish(input: Record<FieldKey, string>) {
+    const res = buildQuery({
+      account: input.account,
+      keywords: input.keywords,
+      exactPhrase: input.exactPhrase,
+      excludedWords: input.excludedWords,
+      since: input.since,
+      until: input.until,
+      minFaves: input.minFaves,
+      minRetweets: input.minRetweets,
+      replies: input.replies,
+      media: input.media,
+    });
+    if (res.ok && !res.query) {
+      setResult(null);
+      setErrorKey("errEmpty");
+      setState("error");
+    } else if (res.ok) {
+      setResult({ query: res.query, searchUrl: res.searchUrl });
+      setErrorKey(null);
+      setState("result");
+    } else {
+      setResult(null);
+      setErrorKey(res.error.key);
+      setState("error");
+    }
+  }
+
   function run() {
     setCopied(false);
     setCopyError(false);
     setState("working");
     if (timer.current) window.clearTimeout(timer.current);
-    timer.current = window.setTimeout(() => {
-      const res = buildQuery({
-        account: values.account,
-        keywords: values.keywords,
-        exactPhrase: values.exactPhrase,
-        excludedWords: values.excludedWords,
-        since: values.since,
-        until: values.until,
-        minFaves: values.minFaves,
-        minRetweets: values.minRetweets,
-        replies: values.replies,
-        media: values.media,
-      });
-      if (res.ok && !res.query) {
-        setResult(null);
-        setErrorKey("errEmpty");
-        setState("error");
-      } else if (res.ok) {
-        setResult({ query: res.query, searchUrl: res.searchUrl });
-        setErrorKey(null);
-        setState("result");
-      } else {
-        setResult(null);
-        setErrorKey(res.error.key);
-        setState("error");
-      }
-    }, 30);
+    timer.current = window.setTimeout(() => finish(values), 30);
   }
+
+  // A link can carry a written query (?q=...): read it back into the fields and,
+  // when the link asks for it (?run=1), build it right away.
+  useEffect(() => {
+    if (prefilled.current) return;
+    prefilled.current = true;
+    const params = new URLSearchParams(window.location.search);
+    const raw = params.get("q");
+    if (!raw) return;
+    const parsed = parseQuery(raw);
+    const next: Record<FieldKey, string> = { ...EMPTY };
+    for (const [key, value] of Object.entries(parsed)) {
+      if (typeof value === "string") next[key as FieldKey] = value;
+    }
+    setValues(next);
+    setResult(null);
+    setErrorKey(null);
+    setCopied(false);
+    setCopyError(false);
+    if (params.get("run") === "1") {
+      setState("working");
+      if (timer.current) window.clearTimeout(timer.current);
+      timer.current = window.setTimeout(() => finish(next), 30);
+    }
+  }, []);
 
   function applySample() {
     setValues({ ...EMPTY, account: t.qbSampleAccount, keywords: t.qbSampleKeywords, since: t.qbSampleSince, until: t.qbSampleUntil });

@@ -459,6 +459,11 @@
           "body": "An account can keep a search as a saved item on X for later; this page does not write to that list, and nothing on this page needs a login to be used."
         }
       ]
+    },
+    {
+      "id": "search-operators-list",
+      "title": "Other operators a date search can carry",
+      "body": "A date window is only one part of the query syntax. The full list of X search operators covers from:, to:, min_faves:, min_retweets:, filter:links, filter:media and filter:replies, each with a reproducible query and a check on the live result: [see every operator with its example](/searchers-want-the-full-list/)."
     }
   ],
   "faq": [
