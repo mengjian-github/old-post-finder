@@ -40,7 +40,7 @@ export function ToolStyles() {
 .ss-tool-card{background:#fff;border:2px solid var(--line);border-radius:var(--radius);padding:28px}
 .ss-hero--compact{padding:20px 0 8px;background:transparent;color:var(--text)}
 .ss-hero--compact .ss-h1{color:var(--text);margin:0;font-size:clamp(26px,3vw,36px);line-height:1.15}
-.ss-lede{max-width:75ch;margin:18px auto 0;color:var(--ink-soft);font-size:17px;line-height:1.55}
+.ss-lede{max-width:75ch;margin:18px 0 0;color:var(--ink-soft);font-size:17px;line-height:1.55}
 .ss-hero-page{padding:28px 0 6px;background:transparent;color:var(--text)}
 .ss-hero-page .ss-h1{color:var(--text);margin:0;font-size:clamp(26px,2.9vw,36px);line-height:1.12;max-width:none}
 

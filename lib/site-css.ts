@@ -18,8 +18,10 @@ h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-0.01em;line-
 p{text-wrap:pretty}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .op-container{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
-.ss-skip{position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--text);padding:10px 16px;z-index:60;border-radius:0 0 8px 0}
-.ss-skip:focus{left:0}
+/* inside <main> every block sits flush on the page's one content edge (frame.css sets the feature line) */
+main .op-container,main .ss-wrap,main .ss-hero-inner,main .ss-tool-section,main .op-section-inner,main .lg-wrap,main .op-closing{max-width:none;margin-left:0;margin-right:0;padding-left:0;padding-right:0}
+.ss-skip{position:fixed;left:16px;top:-120px;background:var(--surface);color:var(--text);padding:10px 16px;z-index:60;border-radius:0 0 8px 0}
+.ss-skip:focus{top:8px}
 /* header */
 .ss-header{background:var(--field);color:#fff;position:relative;z-index:20}
 .ss-header-inner{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:nowrap}
@@ -44,7 +46,9 @@ p{text-wrap:pretty}
 .cf-mobile-menu{display:none;margin-left:auto;position:relative}
 .cf-mobile-menu summary{list-style:none;cursor:pointer;min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border:2px solid rgba(255,255,255,.75);border-radius:9px;color:#fff;font-weight:700;font-size:14px;padding:0 10px}
 .cf-mobile-menu summary::-webkit-details-marker{display:none}
-.cf-mobile-panel{position:absolute;right:0;top:calc(100% + 8px);background:var(--surface);border-radius:12px;padding:10px;min-width:220px;display:flex;flex-direction:column;gap:2px;border:1px solid var(--line);z-index:40}
+.cf-mobile-panel{position:absolute;right:0;top:calc(100% + 8px);background:var(--surface);border-radius:12px;padding:10px;min-width:220px;max-width:calc(100vw - 32px);box-sizing:border-box;display:flex;flex-direction:column;gap:2px;border:1px solid var(--line);z-index:40}
+.cf-mobile-panel *{min-width:0}
+.ss-header .cf-mobile-panel a,.cf-mobile-panel span{white-space:normal;overflow-wrap:anywhere}
 .ss-header .cf-mobile-panel a{color:var(--text);padding:11px 12px;border-radius:8px;min-height:44px;display:flex;align-items:center;font-weight:700}
 .ss-header .cf-mobile-panel a:hover{background:var(--surface-alt);text-decoration:none}
 .cf-mobile-panel .cf-mobile-group{font-size:13px;font-weight:700;color:var(--ink-soft);padding:10px 12px 4px;text-transform:none}
@@ -76,11 +80,11 @@ p{text-wrap:pretty}
 .ss-secondary{min-height:46px;display:inline-flex;align-items:center;justify-content:center;background:#fff;color:var(--text);border:2px solid var(--text);border-radius:9px;font-family:var(--body);font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;padding:0 18px}
 .ss-secondary:hover{background:var(--surface-alt);border-color:var(--accent);color:var(--accent)}
 .ss-secondary:active{background:#F3DDE1}
-.ss-lede{max-width:68ch;margin:34px auto 0;font-size:18px;color:var(--text);text-align:center}
+.ss-lede{max-width:68ch;margin:34px 0 0;font-size:18px;color:var(--text);text-align:left}
 /* sections */
 .op-section{padding:40px 0}
 .op-section--tone{background:var(--surface-alt)}
-.op-section-inner{max-width:880px;margin:0 auto;padding:0 20px}
+.op-section-inner{max-width:880px;margin:0;padding:0}
 .op-h2{font-size:clamp(24px,2.8vw,32px);margin:0 0 14px}
 .op-p{max-width:68ch;margin:0 0 16px}
 .op-steps{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:18px}
@@ -101,7 +105,7 @@ p{text-wrap:pretty}
 .op-faq summary{cursor:pointer;font-weight:700;min-height:48px;display:flex;align-items:center;font-size:17px}
 .op-faq details[open] summary{color:var(--accent)}
 .op-faq p{margin:0 0 14px;max-width:70ch}
-.op-closing{margin:56px auto 0;padding:0 20px 56px;max-width:1120px}
+.op-closing{margin:56px 0 0;padding:0 0 56px}
 .op-closing-inner{background:var(--wine);color:#fff;border-radius:var(--radius);padding:34px;text-align:center;display:grid;gap:10px;justify-items:center}
 .op-closing-inner h2{margin:0;font-size:clamp(24px,2.6vw,30px)}
 .op-closing-inner p{margin:0;max-width:56ch;color:#FBEDF0}
@@ -139,7 +143,7 @@ p{text-wrap:pretty}
 .ct-aside{background:var(--surface-alt);border-radius:var(--radius);padding:22px;display:grid;gap:10px;align-content:start}
 .ct-aside h2{font-size:21px;margin:0}
 /* legal */
-.lg-wrap{max-width:880px;margin:0 auto;padding:0 20px}
+.lg-wrap{max-width:880px;margin:0;padding:0}
 .lg-body{padding:36px 0 12px}
 .lg-body section{padding:18px 0}
 .lg-body h2{font-size:23px;margin:0 0 8px}
