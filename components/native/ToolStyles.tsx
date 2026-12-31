@@ -14,6 +14,11 @@ export function ToolStyles() {
 .op-input::placeholder,.op-textarea::placeholder{color:#7A6670}
 .op-select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--text) 50%),linear-gradient(135deg,var(--text) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 12px) 50%;background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-right:36px}
 .op-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.op-run{gap:8px 18px}
+.op-run .op-btn-primary{flex:1 1 100%;min-height:56px;font-size:18px}
+.op-quiet-link{box-sizing:border-box;display:inline-flex;align-items:center;min-height:24px;padding:0;background:none;border:none;font-family:var(--body);font-weight:600;font-size:15px;color:var(--text);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.op-quiet-link:hover{color:var(--accent)}
+.op-quiet-link:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .op-btn{box-sizing:border-box;min-height:48px;padding:10px 20px;border-radius:9px;font-family:var(--body);font-weight:700;font-size:16px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
 .op-btn-primary{background:var(--accent);color:var(--on-accent);border:2px solid var(--accent)}
 .op-btn-primary:hover{background:#8C1027;border-color:#8C1027}

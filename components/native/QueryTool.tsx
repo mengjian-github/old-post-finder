@@ -237,7 +237,7 @@ export function QueryTool({
         })}
       </div>
 
-      <div className="op-actions">
+      <div className="op-actions op-run">
         <button
           type="button"
           className="op-btn op-btn-primary"
@@ -248,10 +248,10 @@ export function QueryTool({
         >
           {t.qbBuild}
         </button>
-        <button type="button" className="op-btn op-btn-secondary" onClick={applySample}>
+        <button type="button" className="op-quiet-link" onClick={applySample}>
           {t.qbSample}
         </button>
-        <button type="button" className="op-btn op-btn-secondary" onClick={clearAll}>
+        <button type="button" className="op-quiet-link" onClick={clearAll}>
           {t.qbReset}
         </button>
       </div>
