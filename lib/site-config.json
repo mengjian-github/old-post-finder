@@ -1933,6 +1933,8 @@
     }
   ],
   "footerNote": "Old Post Finder is an independent tool, not affiliated with X Corp. It builds search links in your browser and never reads, stores or ranks posts; the search itself runs on X in your own signed-in session.",
+  "contactEmail": "hello@oldpostfinder.com",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-51YMBSE9Z2",
     "clarity": "101f9ym5vka",
