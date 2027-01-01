@@ -74,7 +74,6 @@ export default function PricingPage({ content, config }: { content: PageContent;
       const monthly = Math.round((amount / 12) * 100) / 100;
       big = fmt(monthly);
       per = t.pricingPerMonth;
-      const mAmt = money((monthlyCells ?? [])[1] ?? amount === null ? "" : priceCell);
       const regMonthly = money((monthlyCells ?? [])[1] ?? "");
       const base = regMonthly && regMonthly > 0 ? regMonthly : null;
       const savePct = base ? Math.round((1 - amount / (base * 12)) * 100) : 0;
@@ -96,6 +95,11 @@ export default function PricingPage({ content, config }: { content: PageContent;
           .replace(/^[\s,;.\-]+/, "")
           .trim();
       }
+    }
+    if (product === null && (amount === null || amount === 0)) {
+      big = "Free";
+      per = "";
+      sub = "";
     }
     const limits = cells.slice(2);
     return (

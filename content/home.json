@@ -38,7 +38,7 @@
     {
       "id": "worked-examples",
       "title": "Worked examples",
-      "body": "Real inputs with the query the builder writes and the link it opens on X. Change one value and the rest of the string follows. Once a count looks right, the same string can be saved as a [template](/pricing/) and run again next month.",
+      "body": "Real inputs with the query the builder writes and the link it opens on X. Change one value and the rest of the string follows. Once a count looks right, the same string can be saved as a [template](/pricing/) and run again next month. For the same window cut into single months, the [twitter search by date page](/twitter-search-by-date/) hands each month to the builder as its own query.",
       "steps": [
         {
           "title": "An account inside one year",
@@ -99,6 +99,223 @@
           "body": "A five-year span for a busy account holds more posts than one results page shows. X hands them back a page at a time and stops at its own ceiling. When a range looks thin, split it into single years: each year becomes a link you can open on its own, and the [old tweet finder](/old-tweet-finder/) sets up that year-by-year spread."
         }
       ]
+    },
+    {
+      "id": "empty-results",
+      "title": "When the search comes back empty",
+      "body": "A zero-result page is information, not a dead end. Below are four builds that returned nothing on x.com/search, the exact string that produced the empty page, and the rewritten string that brought posts back. Every example names the input you type, the query a twitter advanced search builder writes, and the step that confirms the fix on X itself.",
+      "items": [
+        {
+          "title": "The date boundary landed on the same day twice",
+          "body": "Input: account @nasa, start 1 January 2025, end 1 January 2025. Output: `from:nasa since:2025-01-01 until:2025-01-01`. Because until: stops before its own date, a start and end on one day describe zero days, and X answers with an empty timeline. Corrected input: end 2 January 2025. Output: `from:nasa since:2025-01-01 until:2025-01-02`. Verification: open both links side by side; the first shows no posts, the second lists the 1 January posts from that account. The builder's preview doubles the end date rule, so the corrected string can be read before anything is copied."
+        },
+        {
+          "title": "The exact phrase was longer than any post says it",
+          "body": "Input: exact phrase \"electric vehicle charging station opened to the public this week\", account @nasa, year 2025. Output: `from:nasa \"electric vehicle charging station opened to the public this week\" since:2025-01-01 until:2026-01-01`. Quotation marks ask for that run of words verbatim, in order, with no gap and no paraphrase; a ten-word run almost never matches, so the count sits at zero. Corrected input: two shorter phrases, \"electric vehicle\" and \"charging station\". Output: `from:nasa \"electric vehicle\" \"charging station\" since:2025-01-01 until:2026-01-01`. Verification: run the shortened query and confirm posts appear; then tighten one phrase at a time until the count falls, which locates the word that broke the match."
+        },
+        {
+          "title": "The account protects its posts from public search",
+          "body": "Input: a protected account's handle in the account field, dates 1 January to 31 December 2024. Output: `from:handle since:2024-01-01 until:2025-01-01`. Nothing in the string is malformed, yet the page stays empty: X indexes only public posts, and a protected account's timeline is visible to approved followers alone, so no operator reaches it. Corrected approach: drop the from: term entirely and search the public phrase on its own, or ask the account owner to share the post. Verification: delete only `from:handle` from the same string and reopen the link; if public posts carrying the phrase appear, the boundary was privacy, not syntax."
+        },
+        {
+          "title": "A media filter sat on an account that posts text",
+          "body": "Input: account @nasa, keyword eclipse, a date range across 2025, and the media-only option switched on. Output: `from:nasa eclipse filter:media since:2025-01-01 until:2026-01-01`. The eclipse chatter from that account during the window was mostly plain sentences and links to a live blog, so requiring an attached photo or video emptied the page. Corrected input: switch the media option off. Output: `from:nasa eclipse since:2025-01-01 until:2026-01-01`. Verification: compare the two links; the filtered page is blank while the unadorned one lists the text posts. Keep the photo filter only when you are hunting an image or a clip."
+        },
+        {
+          "title": "A media filter on a text-only feed",
+          "body": "Input: account @nasa, media only, year 2020. Output: `from:nasa filter:media since:2020-01-01 until:2021-01-01`. X answers with no posts in that window, because nothing from that year matched the media restriction. Corrected input: drop the media-only switch. Corrected output: `from:nasa since:2020-01-01 until:2021-01-01`. Verification: open both queries on x.com/search; the shortened twitter advanced search link lists the year's text posts again."
+        }
+      ]
+    },
+    {
+      "id": "checking-completeness",
+      "title": "How to check the result is complete",
+      "body": "A result count is a snapshot, not a total. Four habits tell you whether a link has shown you everything X keeps for that window, and they apply equally to a shared advanced search twitter link and to the x advanced search screen inside the logged-in app. The habits below hold for every twitter advanced search link, an advanced search twitter form filled on the web, and the x advanced search screen inside the app.",
+      "items": [
+        {
+          "title": "Read the Latest tab before trusting the number",
+          "body": "X opens results on Top, which orders posts by engagement and buries quiet ones far below the first screen. Switch to Latest and the list runs newest first to oldest last. What you are looking for is the oldest post visible at the bottom of your window: if the last item sits inside your since: date, the range was walked to its start. If the last item stops days or weeks early, posts exist in the gap that the page did not hand you, and a narrower window will surface them."
+        },
+        {
+          "title": "Split windows wider than a year",
+          "body": "One link returns a page of posts, not the whole archive, so a five-year span for a busy account is trimmed before you ever see it. Cut the span into single years with since: and until:, open each year as its own link, and add the counts on paper. The [date search page](/twitter-search-by-date/) applies exactly this splitting rule to one calendar month at a time, which is the right grain for a handle with heavy volume."
+        },
+        {
+          "title": "Remove one term at a time and compare",
+          "body": "Start from the full string and note its count. Delete one operator, reload, note the new count, then put the term back and remove the next. The term whose removal moves the count the most is the one actually filtering; a term that changes nothing is misspelled, redundant or outside the date window. A handle typed with an at-sign in the account field (`from:@nasa`) is the classic silent failure, and the comparison exposes it in one pass."
+        },
+        {
+          "title": "Why the count moves between two visits",
+          "body": "New posts enter the index every minute, deleted and suspended accounts leave it, and X's search index can lag behind the live timeline by hours. Engagement-ranked Top results also reshuffle as counts grow. None of that means your query changed. Write down the exact string and the day you ran it, and re-run that string to compare like with like rather than trusting a remembered number from last month."
+        },
+        {
+          "title": "Match the filter to what the account actually publishes",
+          "body": "Media filters, link filters, reply exclusions and min_faves thresholds each cut the window differently. An account that mostly reply-chains has few standalone posts, so a query that hides replies can look empty while a plain keyword search finds dozens. Toggle one checkbox at a time and keep the intermediate counts in a note; the drop between two rows of numbers shows which filter removed what."
+        },
+        {
+          "title": "Two ways the same window miscounts",
+          "body": "Quote-posts and replies belong to separate surfaces on X, so a count on the default tab can omit conversation that mentions the phrase without quoting it. Long threads also get stored under their opening date, which means a month-long window can show the root post while missing a late reply in the same thread. When the exact number matters, run the string once with replies visible and once hidden, and write both figures down with the day you checked."
+        },
+        {
+          "title": "Compare month against month, not visit against visit",
+          "body": "Pick a narrow slice, write down its count, then move the window one month forward without touching anything else. A sudden jump in January, a quiet August, an election week or a storm can explain a spike; comparing the same slice across days mostly measures how busy the index was. Keep the table of slice, date run and count, and the pattern survives a later recheck."
+        },
+        {
+          "title": "Read the count with the filter in mind",
+          "body": "A restriction narrows the total on purpose. `filter:media` leaves out text-only posts, `filter:native_video` keeps uploaded video, `filter:links` demands a URL, and `exclude:replies` or `exclude:retweets` strips those two kinds of row. Remove one filter at a time to see what it removed; the difference between the two numbers is the answer, not a flaw."
+        }
+      ],
+      "table": {
+        "caption": "A five-minute completeness check on one query",
+        "columns": [
+          "Step",
+          "Action on X",
+          "What confirms the window is covered"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "1",
+              "Paste the exact string into x.com/search and switch to Latest",
+              "The bottom post is dated on or after the since: date"
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "Remove the date terms and compare counts",
+              "A smaller dated count means the dates are doing their job"
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "Remove one filter at a time and note each count",
+              "Each filter you intend to keep visibly changes the total"
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "Split the window per year and add the yearly counts",
+              "The sum is close to the full-range count or clearly larger"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "builder-vs-form-vs-typing",
+      "title": "Builder, X's own advanced form, or hand-typed operators",
+      "body": "All three routes end in the same search box on X; a twitter advanced search builder, X's own form and a memorised string differ only in what you must carry in your head. The table compares this page's builder with the advanced search form inside a logged-in x.com session and with operators typed from memory. Ask for the same thing three ways — `from:nasa \"moon landing\" since:2025-01-01 until:2026-01-01` — and the results page is identical, because each route produces the same string. Whichever route you pick, you finish inside X's own twitter advanced search results, so the string, not the screen, decides what comes back.",
+      "table": {
+        "caption": "The same search through three routes",
+        "columns": [
+          "Question",
+          "This builder",
+          "X's advanced search form",
+          "Hand-typed operators"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Who it is for",
+              "Anyone wanting a ready string before signing in, on phone or desktop",
+              "A logged-in x.com user filling a form once per search",
+              "People who already know every operator and the date rule"
+            ]
+          },
+          {
+            "cells": [
+              "What you must remember",
+              "Nothing: fill fields and read the preview string",
+              "Where each field hides on X's form, plus the sign-in",
+              "from:, filter:, min_faves:, quotes and until:'s one-day shift"
+            ]
+          },
+          {
+            "cells": [
+              "Errors it prevents",
+              "Bare from: on an empty account, day-first dates, unbalanced quotes",
+              "Most typos, though an empty field can still write a stray term",
+              "None: each slip is typed by hand into the search bar"
+            ]
+          },
+          {
+            "cells": [
+              "Where the query runs",
+              "Strings are built in your browser; X runs the search",
+              "On x.com after you press the form's search button",
+              "In X's search bar, a bookmark or a shared document"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "what-search-cannot-find",
+      "title": "What no search operator can find",
+      "body": "An operator narrows what X is willing to show; it cannot recover what X no longer holds or never exposed. Even the most patient twitter advanced search request stops at the same boundary. The cases below sit outside every query, and the claims made about them deserve a plain answer. No twitter advanced search switch reaches into those places, and a page that claims a string can is describing something other than X.",
+      "items": [
+        {
+          "title": "Deleted tweets have left the index",
+          "body": "When an author removes a post, or moderation takes it down, the search index drops it and no from:, since: or quoted phrase brings it back. The old query may have returned that post last month; run it today and it returns 0 while every other post in the window remains. Recovery, if it exists at all, belongs to a separate archive that captured the page before deletion, not to X search and not to this tool."
+        },
+        {
+          "title": "Protected accounts stay closed to search",
+          "body": "A protected account publishes to approved followers only. X's public search index holds none of those posts, so a query with the handle in from: comes back empty no matter how common the phrase, the date range or the engagement filter. Dropping the handle searches public conversation around the same words, which is sometimes what the visitor actually needed."
+        },
+        {
+          "title": "Suspended accounts fall out of results",
+          "body": "A suspended account's posts disappear from search pages while the suspension stands. Queries that used to list them return the rest of the window with a gap, and nothing in the syntax reaches behind the suspension. If the account is later reinstated, some posts can reappear in the index, which is why the same string can change count months apart."
+        },
+        {
+          "title": "Old screenshots and claims mislead",
+          "body": "A screenshot showing a query string beside a dramatic count proves nothing today: it carries no date run, no login state and no browser, and the count cannot be reproduced because the index has moved. Pages advertising a deleted-tweet finder usually search a web archive or a scraped copy, then attach an operator string to look like X search. An honest result names the exact query, the day it ran and what X returned on screen."
+        },
+        {
+          "title": "Posts the author kept to a smaller circle",
+          "body": "A post shared with selected followers, a hidden reply or a thread the author narrowed never enters the public index. Searching the handle, the phrase or the date returns only what stayed open. Old tools that promise these rows usually query a web archive or a scraped copy, and neither is X."
+        }
+      ],
+      "table": {
+        "caption": "What a search can and cannot reach on X",
+        "columns": [
+          "Case",
+          "Findable by a query?",
+          "Reason"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Deleted post",
+              "No",
+              "Removed from the index; only a separate archive could hold a copy"
+            ]
+          },
+          {
+            "cells": [
+              "Protected account's posts",
+              "No",
+              "Visible to approved followers only, never indexed publicly"
+            ]
+          },
+          {
+            "cells": [
+              "Suspended account's posts",
+              "No",
+              "Withdrawn while the suspension stands"
+            ]
+          },
+          {
+            "cells": [
+              "Public post inside your date window",
+              "Yes",
+              "Covered by from:, since:, until: and the usual filters"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "faq",
