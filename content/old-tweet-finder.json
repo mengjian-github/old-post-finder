@@ -14,7 +14,7 @@
     {
       "id": "find-old-tweets",
       "title": "Find an account's old tweets",
-      "body": "Type a handle, pick a year, and the old tweet finder writes the since: and until: clauses for you. Each result card holds one ready-to-open link to X for that account and that year, and the link travels with the account and the year inside it.",
+      "body": "Type a handle, pick a year, and the old tweet finder writes the since: and until: clauses for you — the same window math a plain [twitter search by date](/twitter-search-by-date/) query uses. Each result card holds one ready-to-open link to X for that account and that year, and the link travels with the account and the year inside it.",
       "items": [
         {
           "title": "The handle is always an account",
